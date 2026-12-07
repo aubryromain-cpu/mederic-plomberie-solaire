@@ -545,4 +545,9 @@ html,body{background:#0b1320!important}
 section,.sec2,.solar,.zone,.contact,.hero,.sub-hero,.marq,footer{background:transparent!important}
 .glow{display:none}
 #fx{opacity:.3}
+.marq,footer,nav{background:#0b1320!important;border-color:rgba(255,255,255,.06)!important}
+nav{background:rgba(11,19,32,.85)!important}
+.card,.house,.cmp,.room,.tool>*,.panel,.step,.det,details,.post,.pill2{background-color:rgba(255,255,255,.035)!important;background-image:none!important}
+.sub-hero{background:#0b1320!important}
+.sub-hero .glow,.sub-hero::before,.sub-hero::after,.hero::before,.hero::after,section::before,section::after{background-image:none!important}
 

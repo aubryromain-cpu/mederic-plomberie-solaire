@@ -540,4 +540,9 @@ body{background:linear-gradient(135deg,#1b2a52,#3a1f4a 60%,#5a2a1f) fixed}
 .glow{animation:none;opacity:.16}
 #fx{opacity:.5}
 @media(prefers-reduced-motion:reduce){.ac-flap,.air span{animation:none!important}}
+/* fond neutre uniforme */
+html,body{background:#0b1320!important}
+section,.sec2,.solar,.zone,.contact,.hero,.sub-hero,.marq,footer{background:transparent!important}
+.glow{display:none}
+#fx{opacity:.3}
 

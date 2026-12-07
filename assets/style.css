@@ -487,4 +487,24 @@ h2{font-size:clamp(26px,3.2vw,44px)}
 .post:hover,.pill2:hover{transform:translateY(-2px)}
 .tiles label:hover{transform:none}
 .reveal,[data-reveal]{transition-duration:.5s!important}
+/* comparateur compact */
+#comparateur{padding-block:clamp(40px,6vw,70px)}
+#comparateur h2{font-size:clamp(22px,2.4vw,32px)}
+#comparateur .cmp{max-width:640px;margin-inline:0;padding:18px;border-radius:20px}
+#comparateur .chart svg{max-height:200px;width:100%}
+#comparateur .readout b{font-size:clamp(22px,2.4vw,30px)}
+#comparateur .readout span,#comparateur .legend,#comparateur .note{font-size:12px}
+#comparateur .fld{margin-top:14px!important}
+/* échelle globale réduite */
+@media(min-width:901px){body{zoom:.86}}
+section{padding-block:80px;padding-inline:max(5vw,calc((100vw - 1180px)/2))}
+.hero{padding-inline:max(5vw,calc((100vw - 1180px)/2))}
+h1{font-size:clamp(32px,4vw,56px)}
+h2{font-size:clamp(24px,2.8vw,38px)}
+.lead{font-size:16px}
+.btn{padding:12px 22px;font-size:14px}
+.card h3{font-size:18px}.card p,.panel li,.how p,.det li{font-size:14px}
+#comparateur .cmp{max-width:560px}
+#comparateur .chart{max-width:560px}
+#comparateur .chart svg{height:auto;max-height:170px;width:100%}
 

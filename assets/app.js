@@ -31,7 +31,7 @@ $$("dialog").forEach(d=>d.addEventListener("click",e=>{if(e.target===d||e.target
 const mq=$("#mq");if(mq){const w=mq.dataset.words.split("|");mq.textContent="";for(let r=0;r<4;r++)w.forEach(x=>{const a=document.createElement("span");a.textContent=x;const b=document.createElement("span");b.appendChild(svgi("star"));mq.append(a,b)})}
 
 /* ---------- air + mode ---------- */
-const air=$("#air");if(air)for(let i=0;i<22;i++){const s=document.createElement("span");s.style.left=(i/21*100)+"%";s.style.setProperty("--r",((i/21)*50-25)+"deg");s.style.animationDelay=(Math.random()*2.4)+"s";air.appendChild(s)}
+const air=$("#air");if(air)for(let i=0;i<12;i++){const s=document.createElement("span");s.style.left=(i/11*100)+"%";s.style.animationDelay=((i%4)*.75)+"s";air.appendChild(s)}
 const led=$("#led");let heatListeners=[];
 function setMode(heat){document.body.classList.toggle("heat",heat);$$("#sw button, #room-sw button").forEach(x=>{x.classList.toggle("on",(x.dataset.m==="heat")===heat);x.setAttribute("aria-pressed",(x.dataset.m==="heat")===heat)});
  if(led){const from=parseInt(led.textContent)||21,to=heat?23:20;let t=0;const id=setInterval(()=>{t+=.08;led.innerHTML=Math.round(from+(to-from)*Math.min(t,1))+"<small>°C</small>";if(t>=1)clearInterval(id)},40)}

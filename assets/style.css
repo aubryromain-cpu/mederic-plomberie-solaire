@@ -507,4 +507,37 @@ h2{font-size:clamp(24px,2.8vw,38px)}
 #comparateur .cmp{max-width:560px}
 #comparateur .chart{max-width:560px}
 #comparateur .chart svg{height:auto;max-height:170px;width:100%}
+/* timeline propre : ligne derrière les numéros */
+.tl{padding-left:72px}
+.tl::before,.tl::after{left:23.5px;width:2px;top:24px;bottom:24px;z-index:0}
+.tl::after{height:calc((100% - 48px)*var(--p,0));box-shadow:none}
+.tls .nb{z-index:2;left:-72px;width:48px;height:48px;background:var(--ink2);box-shadow:0 0 0 6px var(--ink2)}
+.tls.on .nb{box-shadow:0 0 0 6px var(--ink2),0 0 14px color-mix(in srgb,var(--mode) 45%,transparent)}
+.tls>*:not(.nb){transform:translateY(8px);transition:.45s ease}
+.tls.on>*:not(.nb){transform:none}
+@media(max-width:900px){.tl{padding-left:62px}.tls .nb{left:-62px}}
+/* simulateur réduit */
+#simulateur .tool{gap:30px;margin-top:28px;max-width:900px}
+#simulateur h2{font-size:clamp(22px,2.4vw,32px)}
+#simulateur .tool *{font-size:inherit}
+#simulateur{padding-block:56px}
+#simulateur .tool>*{transform:scale(.92);transform-origin:top left}
+/* fond du site = dégradé solaire */
+body{background:linear-gradient(135deg,#1b2a52,#3a1f4a 60%,#5a2a1f) fixed}
+.sec2{background:rgba(11,19,32,.35)}
+.solar{background:transparent}
+/* clim d'en-tête : animation épurée */
+.ac{width:min(420px,88%);animation:drop .9s 2.4s cubic-bezier(.2,.8,.2,1) both}
+@keyframes drop{from{transform:translateY(-24px);opacity:0}}
+.ac-body{height:120px}
+.ac-body::after{left:7%;right:7%;bottom:12px;height:20px}
+.ac-flap{left:7%;right:7%;bottom:30px;height:3px;border-radius:2px;background:#7d8ba3;transform-origin:top center;animation:flap 6s ease-in-out infinite;z-index:2}
+@keyframes flap{0%,100%{transform:scaleY(1)}50%{transform:scaleY(4)}}
+.air{top:118px;height:110px;left:10%;right:10%;-webkit-mask-image:linear-gradient(#000 40%,transparent);mask-image:linear-gradient(#000 40%,transparent)}
+.air span{width:2px;height:36px;animation:blow2 3s ease-out infinite!important}
+@keyframes blow2{0%{transform:translateY(0);opacity:0}25%{opacity:.55}100%{transform:translateY(90px);opacity:0}}
+.switch{margin-top:110px}
+.glow{animation:none;opacity:.16}
+#fx{opacity:.5}
+@media(prefers-reduced-motion:reduce){.ac-flap,.air span{animation:none!important}}
 

@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-jecOS4/VGwJhhhwWs9zBbbAD/TGc5tF+tTHNmTtDmTM='; style-src-elem 'sha256-RmuzQlnsoOUESrjB59OZblnTFu6a3SmOP3XjxFWFVvk=' https://fonts.googleapis.com; style-src-attr 'unsafe-inline'; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'none'; form-action 'self' mailto:; base-uri 'none'; object-src 'none'; frame-src 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="format-detection" content="telephone=yes">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Médéric Plomberie Solaire – Pose de climatisation réversible à Grabels & Montpellier</title>
+<meta name="description" content="Installateur de climatisation réversible (pompe à chaleur air-air) à Grabels, Montpellier et dans l'Hérault. Plomberie, chauffage, solaire thermique Qualisol. Devis gratuit.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;600;800&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#0b1320;--ink2:#121c2e;--cold:#3ec6ff;--hot:#ff7a3d;--sun:#ffc83d;--mode:var(--cold);--mode2:#2a7bff;--txt:#e8eef8;--mute:#93a3bd}
+body.heat{--mode:var(--hot);--mode2:#ff3d5a}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{font-family:Inter,sans-serif;background:var(--ink);color:var(--txt);overflow-x:hidden;transition:--mode .6s}
+h1,h2,h3,.logo{font-family:Sora,sans-serif}
+a{color:inherit;text-decoration:none}
+nav{position:fixed;inset:0 0 auto 0;z-index:50;display:flex;justify-content:space-between;align-items:center;padding:16px 5vw;backdrop-filter:blur(14px);background:rgba(11,19,32,.55);border-bottom:1px solid rgba(255,255,255,.06)}
+.logo{font-weight:800;letter-spacing:-.02em}.logo span{color:var(--mode);transition:color .6s}
+nav ul{display:flex;gap:28px;list-style:none;font-size:14px;color:var(--mute)}
+nav ul a:hover{color:#fff}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:14px 26px;border-radius:99px;font-weight:600;font-family:Sora;font-size:15px;background:linear-gradient(135deg,var(--mode),var(--mode2));color:#06101c;border:0;cursor:pointer;position:relative;overflow:hidden;transition:transform .25s,box-shadow .4s;box-shadow:0 10px 40px -10px var(--mode)}
+.btn:hover{transform:translateY(-3px) scale(1.03)}
+.btn.ghost{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.25);box-shadow:none}
+.btn::after{content:"";position:absolute;top:0;left:-60%;width:40%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.5),transparent);transform:skewX(-20deg);animation:shine 3.5s infinite}
+.btn.ghost::after{display:none}
+@keyframes shine{to{left:130%}}
+/* HERO */
+.hero{min-height:100vh;position:relative;display:grid;grid-template-columns:1.1fr 1fr;align-items:center;padding:120px 5vw 60px;gap:30px;overflow:hidden}
+#fx{position:absolute;inset:0;width:100%;height:100%;z-index:0}
+.glow{position:absolute;width:60vw;height:60vw;border-radius:50%;background:radial-gradient(circle,var(--mode),transparent 65%);opacity:.22;right:-15vw;top:-10vw;filter:blur(40px);transition:background .8s;animation:float 9s ease-in-out infinite}
+@keyframes float{50%{transform:translate(-4vw,5vh) scale(1.1)}}
+.hero>*:not(canvas):not(.glow){position:relative;z-index:2}
+.tag{display:inline-flex;gap:8px;align-items:center;font-size:13px;padding:7px 14px;border:1px solid rgba(255,255,255,.15);border-radius:99px;color:var(--mute);margin-bottom:26px;background:rgba(255,255,255,.04)}
+.tag i{width:8px;height:8px;border-radius:50%;background:var(--mode);box-shadow:0 0 0 0 var(--mode);animation:pulse 2s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 10px transparent}}
+h1{font-size:clamp(40px,6.2vw,92px);line-height:.98;letter-spacing:-.04em;font-weight:800}
+h1 .w{display:inline-block;overflow:hidden;vertical-align:bottom}
+h1 .w b{display:inline-block;transform:translateY(110%);animation:up .9s 2.5s cubic-bezier(.2,.8,.2,1) forwards;font-weight:800}
+@keyframes up{to{transform:none}}
+.grad{background:linear-gradient(90deg,var(--mode),var(--mode2),var(--mode));background-size:200%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:slide 4s linear infinite}
+@keyframes slide{to{background-position:200%}}
+.lead{margin:26px 0 34px;max-width:520px;color:var(--mute);font-size:18px;line-height:1.6;opacity:0;animation:fade 1s 3.2s forwards}
+.cta{display:flex;gap:14px;flex-wrap:wrap;opacity:0;animation:fade 1s 3.4s forwards}
+@keyframes fade{to{opacity:1}}
+/* AC unit */
+.stage{display:flex;flex-direction:column;align-items:center;gap:26px}
+.ac{width:min(520px,90%);position:relative;animation:drop 1.2s 2.6s cubic-bezier(.2,.8,.2,1) both}
+@keyframes drop{from{transform:translateY(-80px);opacity:0}}
+.ac-body{height:150px;border-radius:26px 26px 36px 36px;background:linear-gradient(180deg,#fdfefe,#cfd8e6);box-shadow:0 40px 80px -20px rgba(0,0,0,.6),0 0 90px -20px var(--mode);position:relative;display:flex;align-items:center;justify-content:space-between;padding:0 30px;transition:box-shadow .8s}
+.ac-body::after{content:"";position:absolute;left:5%;right:5%;bottom:14px;height:22px;border-radius:0 0 20px 20px;background:#0b1320;box-shadow:inset 0 -6px 12px rgba(0,0,0,.6)}
+.ac-flap{position:absolute;left:6%;right:6%;bottom:12px;height:8px;background:#aab6c9;border-radius:4px;transform-origin:top;animation:flap 4s ease-in-out infinite;z-index:2}
+@keyframes flap{50%{transform:rotate(-14deg) scaleY(1.5)}}
+.led{font-family:Sora;font-weight:800;font-size:34px;color:#0b1320;letter-spacing:-.03em}
+.led small{font-size:15px}
+.dot{width:12px;height:12px;border-radius:50%;background:var(--mode);box-shadow:0 0 14px var(--mode);animation:pulse 2s infinite;transition:background .6s}
+.air{position:absolute;left:8%;right:8%;top:150px;height:200px;pointer-events:none}
+.air span{position:absolute;top:0;width:3px;height:70px;border-radius:3px;background:linear-gradient(var(--mode),transparent);opacity:0;animation:blow 2.4s linear infinite}
+@keyframes blow{0%{transform:translateY(0) rotate(var(--r));opacity:0}20%{opacity:.8}100%{transform:translateY(190px) rotate(var(--r));opacity:0}}
+.switch{display:flex;background:rgba(255,255,255,.07);border-radius:99px;padding:5px;position:relative;margin-top:190px;border:1px solid rgba(255,255,255,.1);z-index:3}
+.switch button{position:relative;z-index:2;border:0;background:none;color:#fff;font:600 14px Sora;padding:12px 24px;cursor:pointer;border-radius:99px;transition:color .3s}
+.switch .pill{position:absolute;top:5px;bottom:5px;left:5px;width:calc(50% - 5px);border-radius:99px;background:linear-gradient(135deg,var(--mode),var(--mode2));transition:transform .5s cubic-bezier(.7,0,.2,1),background .6s}
+body.heat .switch .pill{transform:translateX(100%)}
+.switch button.on{color:#06101c}
+.scroll{position:absolute;bottom:22px;left:50%;width:22px;height:36px;border:2px solid rgba(255,255,255,.3);border-radius:12px;z-index:2}
+.scroll::after{content:"";position:absolute;left:50%;top:6px;width:3px;height:7px;margin-left:-1.5px;background:#fff;border-radius:2px;animation:sc 1.6s infinite}
+@keyframes sc{to{transform:translateY(12px);opacity:0}}
+/* marquee */
+.marq{border-block:1px solid rgba(255,255,255,.08);overflow:hidden;white-space:nowrap;padding:20px 0;background:var(--ink2)}
+.marq div{display:inline-block;animation:mq 28s linear infinite;font:600 22px Sora;letter-spacing:.04em;color:#e8eef8;-webkit-text-stroke:0}
+.marq span{margin:0 28px}.marq em{color:var(--mode);font-style:normal;-webkit-text-stroke:0}
+@keyframes mq{to{transform:translateX(-50%)}}
+section{padding:120px 5vw;position:relative}
+.eyebrow{color:var(--mode);font:600 13px Sora;letter-spacing:.18em;text-transform:uppercase;margin-bottom:16px}
+h2{font-size:clamp(32px,4.6vw,64px);letter-spacing:-.035em;line-height:1.02;max-width:900px}
+.rv{opacity:0;transform:translateY(50px);transition:opacity .9s,transform .9s cubic-bezier(.2,.8,.2,1);transition-delay:var(--d,0s)}
+.rv.in{opacity:1;transform:none}
+/* why */
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:22px;margin-top:60px}
+.card{padding:34px;border-radius:26px;background:linear-gradient(160deg,rgba(255,255,255,.07),rgba(255,255,255,.02));border:1px solid rgba(255,255,255,.08);position:relative;overflow:hidden;transition:transform .4s,border-color .4s}
+.card::before{content:"";position:absolute;inset:0;background:radial-gradient(400px circle at var(--mx,50%) var(--my,0%),color-mix(in srgb,var(--mode) 28%,transparent),transparent 60%);opacity:0;transition:opacity .4s}
+.card:hover{transform:translateY(-8px);border-color:var(--mode)}.card:hover::before{opacity:1}
+.card>*{position:relative}
+.ico{width:54px;height:54px;border-radius:16px;display:grid;place-items:center;background:linear-gradient(135deg,var(--mode),var(--mode2));margin-bottom:22px;font-size:26px;transition:background .6s}
+.card h3{font-size:21px;margin-bottom:10px}.card p{color:var(--mute);line-height:1.6;font-size:15px}
+/* split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}
+.steps{counter-reset:s;display:grid;gap:18px;margin-top:40px}
+.step{display:flex;gap:20px;padding:22px;border-radius:20px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.07);counter-increment:s}
+.step::before{content:"0" counter(s);font:800 34px Sora;color:var(--mode);min-width:56px}
+.step h3{font-size:18px;margin-bottom:4px}.step p{color:var(--mute);font-size:14px;line-height:1.5}
+.house{position:relative;aspect-ratio:1;border-radius:40px;background:radial-gradient(circle at 50% 40%,color-mix(in srgb,var(--mode) 30%,transparent),transparent 70%),var(--ink2);border:1px solid rgba(255,255,255,.08);display:grid;place-items:center;overflow:hidden}
+.house svg{width:80%}
+.ring{position:absolute;border:1px solid var(--mode);border-radius:50%;opacity:0;animation:ring 4s infinite;width:30%;aspect-ratio:1}
+.ring:nth-child(2){animation-delay:1.3s}.ring:nth-child(3){animation-delay:2.6s}
+@keyframes ring{from{transform:scale(.3);opacity:.9}to{transform:scale(3.4);opacity:0}}
+/* stats */
+.stats{background:linear-gradient(135deg,#102a56,#1a1245);display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:30px;text-align:center}
+.stats b{display:block;font:800 clamp(48px,6vw,84px) Sora;letter-spacing:-.04em;background:linear-gradient(var(--sun),var(--hot));-webkit-background-clip:text;background-clip:text;color:transparent}
+.stats span{color:var(--mute)}
+/* other services */
+.svc{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin-top:50px}
+.svc a{padding:28px;border-radius:22px;background:var(--ink2);border:1px solid rgba(255,255,255,.07);transition:.35s;display:block}
+.svc a:hover{background:var(--mode);color:#06101c;transform:translateY(-6px)}
+.svc a:hover p{color:#06101c}
+.svc h3{margin:10px 0 6px;font-size:18px}.svc p{color:var(--mute);font-size:14px;line-height:1.5}
+/* contact */
+.contact{display:grid;grid-template-columns:1fr 1fr;gap:60px;background:var(--ink2)}
+form{display:grid;gap:14px}
+input,textarea{width:100%;padding:16px 18px;border-radius:14px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);color:#fff;font:inherit;transition:border-color .3s,box-shadow .3s}
+input:focus,textarea:focus{outline:0;border-color:var(--mode);box-shadow:0 0 0 4px color-mix(in srgb,var(--mode) 25%,transparent)}
+textarea{min-height:120px;resize:vertical}
+.info p{margin:12px 0;color:var(--mute);font-size:17px}.info b{color:#fff}
+footer{padding:30px 5vw;text-align:center;color:var(--mute);font-size:13px;border-top:1px solid rgba(255,255,255,.06)}
+.call{position:fixed;right:22px;bottom:22px;z-index:60;width:62px;height:62px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(135deg,var(--mode),var(--mode2));font-size:26px;box-shadow:0 10px 40px -5px var(--mode);animation:pulse 2.4s infinite}
+@media(max-width:900px){.hero,.split,.contact{grid-template-columns:1fr}nav ul{display:none}.stage{margin-top:20px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv,.lead,.cta,h1 .w b{opacity:1!important;transform:none!important}}
+
+/* LOGO + PRELOADER */
+.brand{display:flex;align-items:center;gap:12px}
+.brand img{height:46px;width:62px;object-fit:cover;border-radius:14px;background:#fff;box-shadow:0 0 0 2px rgba(255,255,255,.9),0 6px 20px -4px var(--mode);transition:transform .6s cubic-bezier(.3,1.6,.5,1)}
+.brand:hover img{transform:rotate(-8deg) scale(1.12)}
+#pre{position:fixed;inset:0;z-index:200;background:var(--ink);display:grid;place-items:center;animation:preOut .9s 2.3s cubic-bezier(.8,0,.2,1) forwards}
+@keyframes preOut{to{clip-path:circle(0% at 50% 50%);visibility:hidden}}
+#pre{clip-path:circle(150% at 50% 50%)}
+.pl{position:relative;width:min(300px,70vw);animation:plIn 1.1s cubic-bezier(.2,.9,.2,1) both}
+.pl img{width:100%;display:block;border-radius:34px;background:#fff;box-shadow:0 0 120px -10px #ff7a3d,0 0 120px -10px #3ec6ff}
+.pl::before{content:"";position:absolute;inset:-14px;border-radius:46px;background:conic-gradient(var(--cold),var(--hot),var(--cold));filter:blur(2px);z-index:-1;animation:spin 2s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes plIn{from{transform:scale(.4) rotate(-12deg);opacity:0;filter:blur(14px)}}
+.bar{position:absolute;left:0;right:0;bottom:-34px;height:3px;background:rgba(255,255,255,.15);border-radius:3px;overflow:hidden}
+.bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--cold),var(--hot));animation:ld 2s .2s forwards}
+@keyframes ld{to{width:100%}}
+.herologo{display:block;width:150px;margin-bottom:26px;position:relative;animation:hl 1.4s 2.5s cubic-bezier(.2,.9,.2,1) both}
+.herologo img{width:100%;display:block;border-radius:28px;background:#fff;position:relative;z-index:1;animation:bob 6s ease-in-out infinite}
+.herologo::before{content:"";position:absolute;inset:-8px;border-radius:36px;background:conic-gradient(from 0deg,var(--cold),var(--hot),var(--cold));animation:spin 6s linear infinite;opacity:.9}
+.herologo::after{content:"";position:absolute;inset:-30px;border-radius:50%;border:1px dashed rgba(255,255,255,.3);animation:spin 20s linear infinite reverse}
+@keyframes hl{from{opacity:0;transform:translateY(-40px) scale(.6)}}
+@keyframes bob{50%{transform:translateY(-6px)}}
+.certs{display:flex;gap:18px;align-items:center;margin-top:34px;flex-wrap:wrap}
+.certs img{height:70px;border-radius:12px;background:#fff;padding:4px;transition:transform .4s}
+.certs img:hover{transform:translateY(-6px) rotate(-3deg)}
+.certs span{color:var(--mute);font-size:13px;max-width:220px}
+
+.brand img,.herologo img{display:none}
+.mk{width:46px;height:46px;overflow:visible;flex:none;filter:drop-shadow(0 0 10px rgba(255,140,60,.45))}
+.mk .rays{transform-origin:50px 50px;animation:spin 24s linear infinite}
+.mk .ringdraw{transform-origin:50px 50px;animation:spin 8s linear infinite reverse}
+.mk use{transform-origin:50% 50%}
+.brand{gap:12px}.brand:hover .mk{animation:wob .8s}
+@keyframes wob{40%{transform:rotate(-20deg) scale(1.15)}}
+.wm{display:flex;flex-direction:column;line-height:1}
+.wm b{font:800 19px Sora;letter-spacing:.14em;background:linear-gradient(90deg,#fff,#cfe9ff);-webkit-background-clip:text;background-clip:text;color:transparent}
+.wm small{font:500 9.5px Inter;letter-spacing:.32em;text-transform:uppercase;margin-top:5px;background:linear-gradient(90deg,#4fd0ff,#ff8a3d);-webkit-background-clip:text;background-clip:text;color:transparent}
+.herologo{display:flex;align-items:center;gap:18px;width:auto;margin-bottom:28px;animation:hl 1.2s 2.5s cubic-bezier(.2,.9,.2,1) both}
+.herologo::before,.herologo::after{display:none}
+.herologo .mk{width:84px;height:84px}
+.wm.big b{font-size:30px}.wm.big small{font-size:11px}
+.pl{width:auto;display:flex;flex-direction:column;align-items:center;gap:22px}
+.pl::before{display:none}
+.mk.big{width:min(190px,45vw);height:min(190px,45vw);animation:pop 1.2s cubic-bezier(.2,.9,.2,1) both}
+@keyframes pop{from{transform:scale(.3) rotate(-90deg);opacity:0}}
+.plt{text-align:center;animation:fade 1s .7s both}
+.plt b{display:block;font:800 40px Sora;letter-spacing:.2em;color:#fff}
+.plt small{display:block;margin-top:8px;font:500 12px Inter;letter-spacing:.5em;color:var(--mute)}
+.bar{position:relative!important;bottom:auto!important;width:240px}
+@media(max-width:600px){.wm.big b{font-size:22px}.wm b{font-size:15px}}
+
+/* CONTENT+ */
+.how{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:0;margin-top:60px;position:relative}
+.how .n{padding:30px;border-left:1px solid rgba(255,255,255,.12);position:relative}
+.how .n::before{content:"";position:absolute;left:-5px;top:36px;width:9px;height:9px;border-radius:50%;background:var(--mode);box-shadow:0 0 14px var(--mode)}
+.how h3{font-size:20px;margin:8px 0}.how p{color:var(--mute);line-height:1.6;font-size:15px}
+.how .k{font:800 13px Sora;color:var(--mode);letter-spacing:.15em}
+.tabs{display:flex;gap:10px;flex-wrap:wrap;margin:46px 0 26px}
+.tabs button{padding:12px 22px;border-radius:99px;border:1px solid rgba(255,255,255,.18);background:none;color:#fff;font:600 14px Sora;cursor:pointer;transition:.3s}
+.tabs button.on{background:linear-gradient(135deg,var(--mode),var(--mode2));color:#06101c;border-color:transparent}
+.panel{display:none;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px}
+.panel.on{display:grid}
+.panel .box{padding:28px;border-radius:22px;background:var(--ink2);border:1px solid rgba(255,255,255,.08);animation:fade .6s both}
+.panel h3{font-size:18px;margin-bottom:14px;color:var(--mode)}
+.panel li{list-style:none;padding:9px 0 9px 26px;position:relative;color:#cdd8ea;font-size:15px;line-height:1.45;border-bottom:1px solid rgba(255,255,255,.05)}
+.panel li::before{content:"✓";position:absolute;left:0;color:var(--mode);font-weight:700}
+.use{display:flex;flex-wrap:wrap;gap:12px;margin-top:40px}
+.use span{padding:12px 20px;border-radius:99px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);font-size:15px}
+.faq{max-width:900px;margin-top:50px}
+details{border-bottom:1px solid rgba(255,255,255,.12);padding:22px 0}
+summary{cursor:pointer;font:600 19px Sora;list-style:none;display:flex;justify-content:space-between;gap:20px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--mode);font-size:28px;line-height:1;transition:transform .35s}
+details[open] summary::after{transform:rotate(45deg)}
+details p{color:var(--mute);line-height:1.7;margin-top:14px;max-width:760px;animation:fade .5s both}
+.zone{background:linear-gradient(135deg,#0f2447,#1a1245);display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}
+.radar{aspect-ratio:1;max-width:380px;margin:auto;border-radius:50%;position:relative;border:1px solid rgba(255,255,255,.2);background:radial-gradient(circle,rgba(62,198,255,.15),transparent 70%);width:100%}
+.radar::before,.radar::after{content:"";position:absolute;inset:18%;border:1px dashed rgba(255,255,255,.25);border-radius:50%}
+.radar::after{inset:36%}
+.radar i{position:absolute;inset:0;border-radius:50%;background:conic-gradient(from 0deg,transparent 0 80%,color-mix(in srgb,var(--mode) 60%,transparent));animation:spin 4s linear infinite}
+.radar b{position:absolute;left:50%;top:50%;width:16px;height:16px;margin:-8px;border-radius:50%;background:var(--sun);box-shadow:0 0 0 8px rgba(255,200,61,.25)}
+.radar em{position:absolute;left:50%;bottom:-34px;transform:translateX(-50%);font:600 13px Sora;color:var(--mute);font-style:normal;white-space:nowrap}
+@media(max-width:900px){.zone{grid-template-columns:1fr}}
+
+/* DETAILS + SOLAR + LEGAL */
+.solar{background:linear-gradient(135deg,#1b2a52,#3a1f4a 60%,#5a2a1f);display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}
+.solar .big{font:800 clamp(70px,11vw,160px) Sora;line-height:.9;letter-spacing:-.05em;background:linear-gradient(var(--sun),var(--hot));-webkit-background-clip:text;background-clip:text;color:transparent}
+.solar p{color:#d6c9dd;line-height:1.7;margin-top:18px;max-width:520px}
+.flow{display:grid;gap:14px}
+.flow div{display:flex;align-items:center;gap:16px;padding:18px 22px;border-radius:20px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.12);position:relative}
+.flow div+div::before{content:"";position:absolute;left:44px;top:-15px;width:2px;height:14px;background:linear-gradient(var(--sun),var(--hot));animation:drip 1.6s linear infinite}
+@keyframes drip{from{transform:scaleY(0);transform-origin:top}to{transform:scaleY(1);transform-origin:top}}
+.flow span{font-size:28px}.flow b{display:block;font-family:Sora}.flow small{color:#cbbdd3}
+.det{margin-top:50px;display:grid;gap:14px}
+.det details{border:1px solid rgba(255,255,255,.1);border-radius:20px;padding:6px 26px;background:var(--ink2)}
+.det summary{padding:18px 0;font-size:18px}
+.det ul{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:0 30px;margin:10px 0 22px}
+.det li{list-style:none;padding:8px 0 8px 24px;position:relative;color:#cdd8ea;font-size:15px;line-height:1.45}
+.det li::before{content:"→";position:absolute;left:0;color:var(--mode)}
+.det p{margin:0 0 14px}
+.foot a{margin:0 10px;color:var(--mute);cursor:pointer;text-decoration:underline;background:none;border:0;font:inherit}
+dialog{margin:auto;max-width:640px;width:92vw;border:1px solid rgba(255,255,255,.15);border-radius:24px;background:var(--ink2);color:var(--txt);padding:34px}
+dialog::backdrop{background:rgba(5,9,16,.8);backdrop-filter:blur(6px)}
+dialog h3{font-size:24px;margin-bottom:14px}dialog p{color:var(--mute);line-height:1.65;margin:10px 0;font-size:14.5px}
+dialog .btn{margin-top:14px}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+.fmsg{font-size:14px;min-height:20px;color:var(--mute)}.fmsg.err{color:#ff8a8a}.fmsg.ok{color:#7dffb0}
+@media(max-width:900px){.solar{grid-template-columns:1fr}}
+
+.i{width:1.15em;height:1.15em;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;vertical-align:-.2em;margin-right:.45em;flex:none}
+.ico .i{width:28px;height:28px;margin:0;color:#fff;stroke-width:1.6}
+.svc a>span .i{width:34px;height:34px;margin:0;color:var(--mode);transition:.35s}
+.svc a:hover>span .i{color:#06101c}
+.flow span .i{width:30px;height:30px;margin:0;color:var(--sun)}
+.flow span{display:grid;place-items:center;width:52px;height:52px;border-radius:14px;background:rgba(255,255,255,.08);flex:none}
+.call .i{width:28px;height:28px;margin:0;color:#06101c}
+.marq .i{fill:var(--mode);stroke:none;width:.8em;height:.8em;margin:0}
+.switch button .i{margin-right:.4em}
+.use span .i{color:var(--mode)}
+.tabs button .i{color:inherit}
+summary .i{color:var(--mode);margin-right:.6em}
+.radar em .i{color:var(--sun)}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="i-flame" viewBox="0 0 24 24"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.07-2.14-.22-4.05 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.15.43-2.29 1-3a2.5 2.5 0 0 0 2.5 2.5z"/></symbol><symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></symbol><symbol id="i-snow" viewBox="0 0 24 24"><path d="M2 12h20M12 2v20M20 16l-4-4 4-4M4 8l4 4-4 4M16 4l-4 4-4-4M8 20l4-4 4 4"/></symbol><symbol id="i-wind" viewBox="0 0 24 24"><path d="M17.7 7.7a2.5 2.5 0 1 1 1.8 4.3H2M9.6 4.6A2 2 0 1 1 11 8H2M12.6 19.4A2 2 0 1 0 14 16H2"/></symbol><symbol id="i-drops" viewBox="0 0 24 24"><path d="M7 16.3c2.2 0 4-1.83 4-4.05 0-1.16-.57-2.26-1.71-3.19S7.29 6.75 7 5.3c-.29 1.45-1.14 2.84-2.29 3.76S3 11.1 3 12.25c0 2.22 1.8 4.05 4 4.05zM12.56 6.6A10.97 10.97 0 0 0 14 3.02c.5 2.5 2 4.9 4 6.5s3 3.5 3 5.5a6.98 6.98 0 0 1-11.91 4.97"/></symbol><symbol id="i-bath" viewBox="0 0 24 24"><path d="M9 6 6.5 3.5a1.5 1.5 0 0 0-1-.5C4.683 3 4 3.683 4 4.5V17a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-5M10 5 8 7M2 12h20M7 19v2M17 19v2"/></symbol><symbol id="i-wrench" viewBox="0 0 24 24"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94z"/></symbol><symbol id="i-shield" viewBox="0 0 24 24"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></symbol><symbol id="i-home" viewBox="0 0 24 24"><path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8M3 10a2 2 0 0 1 .709-1.528l7-5.999a2 2 0 0 1 2.582 0l7 5.999A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></symbol><symbol id="i-building" viewBox="0 0 24 24"><path d="M6 22V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v18zM6 12H4a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2h2M18 9h2a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2h-2M10 6h4M10 10h4M10 14h4M10 18h4"/></symbol><symbol id="i-bed" viewBox="0 0 24 24"><path d="M2 4v16M2 8h18a2 2 0 0 1 2 2v10M2 17h20M6 8v9"/></symbol><symbol id="i-hat" viewBox="0 0 24 24"><path d="M2 18a1 1 0 0 0 1 1h18a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1H3a1 1 0 0 0-1 1zM10 10V5a1 1 0 0 1 1-1h2a1 1 0 0 1 1 1v5M4 15v-3a6 6 0 0 1 6-6M14 6a6 6 0 0 1 6 6v3"/></symbol><symbol id="i-flask" viewBox="0 0 24 24"><path d="M10 2v7.527a2 2 0 0 1-.211.896L4.72 20.55a1 1 0 0 0 .9 1.45h12.76a1 1 0 0 0 .9-1.45l-5.069-10.127A2 2 0 0 1 14 9.527V2M8.5 2h7M7 16h10"/></symbol><symbol id="i-tank" viewBox="0 0 24 24"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14a9 3 0 0 0 18 0V5M3 12a9 3 0 0 0 18 0"/></symbol><symbol id="i-bolt" viewBox="0 0 24 24"><path d="M13 2 3 14h9l-1 8 10-12h-9z"/></symbol><symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></symbol><symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></symbol><symbol id="i-star" viewBox="0 0 24 24"><path d="M12 2l2.4 7.6L22 12l-7.6 2.4L12 22l-2.4-7.6L2 12l7.6-2.4z"/></symbol></svg>
+<svg width="0" height="0" style="position:absolute"><defs>
+<linearGradient id="gB" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4fd0ff"/><stop offset="1" stop-color="#1b4fd8"/></linearGradient>
+<linearGradient id="gO" x1="1" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffb23d"/><stop offset="1" stop-color="#ff5a1f"/></linearGradient>
+<symbol id="mark" viewBox="-6 -6 112 112">
+<g class="rays" fill="url(#gO)"><path d="M50 -2 L53.5 9 L46.5 9Z" transform="rotate(0 50 50)"/><path d="M50 -2 L53.5 9 L46.5 9Z" transform="rotate(30 50 50)"/><path d="M50 -2 L53.5 9 L46.5 9Z" transform="rotate(60 50 50)"/><path d="M50 -2 L53.5 9 L46.5 9Z" transform="rotate(90 50 50)"/><path d="M50 -2 L53.5 9 L46.5 9Z" transform="rotate(120 50 50)"/><path d="M50 -2 L53.5 9 L46.5 9Z" transform="rotate(150 50 50)"/><path d="M50 -2 L53.5 9 L46.5 9Z" transform="rotate(180 50 50)"/><path d="M50 -2 L53.5 9 L46.5 9Z" transform="rotate(210 50 50)"/><path d="M50 -2 L53.5 9 L46.5 9Z" transform="rotate(240 50 50)"/><path d="M50 -2 L53.5 9 L46.5 9Z" transform="rotate(270 50 50)"/><path d="M50 -2 L53.5 9 L46.5 9Z" transform="rotate(300 50 50)"/><path d="M50 -2 L53.5 9 L46.5 9Z" transform="rotate(330 50 50)"/></g>
+<circle cx="50" cy="50" r="46" fill="none" stroke="url(#gB)" stroke-width="1.6" stroke-dasharray="210 80" class="ringdraw"/>
+<path d="M50 14A36 36 0 0 0 50 86A18 18 0 0 0 50 50A18 18 0 0 1 50 14Z" fill="url(#gB)"/>
+<path d="M50 14A36 36 0 0 1 50 86A18 18 0 0 1 50 50A18 18 0 0 0 50 14Z" fill="url(#gO)"/>
+<circle cx="50" cy="32" r="18" fill="url(#gO)"/><circle cx="50" cy="68" r="18" fill="url(#gB)"/><circle cx="50" cy="32" r="5.5" fill="#fff" opacity=".92"/><circle cx="50" cy="68" r="5.5" fill="#fff" opacity=".92"/>
+</symbol></defs></svg>
+<div id="pre"><div class="pl"><svg class="mk big"><use href="#mark"/></svg><div class="plt"><b>MÉDÉRIC</b><small>PLOMBERIE · SOLAIRE</small></div><div class="bar"><i></i></div></div></div>
+<nav>
+  <a class="logo brand" href="#top"><svg class="mk"><use href="#mark"/></svg><span class="wm"><b>MÉDÉRIC</b><small>Plomberie · Solaire</small></span></a>
+  <ul><li><a href="#clim">Climatisation</a></li><li><a href="#methode">Installation</a></li><li><a href="#solaire">Solaire</a></li><li><a href="#expertises">Expertises</a></li><li><a href="#faq">FAQ</a></li><li><a href="#contact">Contact</a></li></ul>
+  <a class="btn" href="tel:0663254504">06 63 25 45 04</a>
+</nav>
+
+<header class="hero" id="top">
+  <canvas id="fx"></canvas><div class="glow"></div>
+  <div>
+    <div class="herologo"><svg class="mk"><use href="#mark"/></svg><div class="wm big"><b>MÉDÉRIC</b><small>Plomberie · Solaire · Climatisation</small></div></div>
+    <div class="tag"><i></i> Grabels · Montpellier · Hérault</div>
+    <h1>
+      <span class="w"><b>Votre</b></span> <span class="w"><b style="animation-delay:2.6s">confort,</b></span><br>
+      <span class="w"><b style="animation-delay:2.7s" class="grad">chaud&nbsp;ou</b></span><br>
+      <span class="w"><b style="animation-delay:2.8s" class="grad">froid.</b></span>
+    </h1>
+    <p class="lead">Spécialiste de la <strong style="color:#fff">pose de climatisation réversible</strong> : une seule installation pour rafraîchir l'été et chauffer l'hiver. Étude, pose soignée, garantie décennale.</p>
+    <div class="cta"><a class="btn" href="#contact">Devis gratuit →</a><a class="btn ghost" href="#clim">Découvrir la clim réversible</a></div>
+    <div class="certs"><img src="data:image/jpeg;base64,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" alt="Qualisol"><img src="data:image/jpeg;base64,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" alt="Professionnel du gaz"><span>Qualisol · Professionnel du gaz · Garantie décennale</span></div>
+  </div>
+  <div class="stage">
+    <div class="ac">
+      <div class="ac-body"><div class="led" id="led">21<small>°C</small></div><div class="dot"></div><div class="ac-flap"></div></div>
+      <div class="air" id="air"></div>
+    </div>
+    <div class="switch" id="sw"><div class="pill"></div><button class="on" data-m="cool"><svg class="i"><use href="#i-snow"/></svg> Été · Froid</button><button data-m="heat"><svg class="i"><use href="#i-flame"/></svg> Hiver · Chaud</button></div>
+  </div>
+  <div class="scroll"></div>
+</header>
+
+<div class="marq"><div id="mq"></div></div>
+
+<section id="clim">
+  <div class="eyebrow rv">Notre spécialité</div>
+  <h2 class="rv">Une clim réversible, <span class="grad">4 saisons</span> de confort.</h2>
+  <div class="grid">
+    <div class="card rv" style="--d:.05s"><div class="ico"><svg class="i"><use href="#i-snow"/></svg></div><h3>Fraîcheur l'été</h3><p>Fini les nuits étouffantes sous le soleil du Sud : la température de chaque pièce est maîtrisée.</p></div>
+    <div class="card rv" style="--d:.15s"><div class="ico"><svg class="i"><use href="#i-flame"/></svg></div><h3>Chaleur l'hiver</h3><p>Le même appareil fonctionne en pompe à chaleur et chauffe votre logement avec un système performant.</p></div>
+    <div class="card rv" style="--d:.25s"><div class="ico"><svg class="i"><use href="#i-wrench"/></svg></div><h3>Pose par un plombier-chauffagiste</h3><p>Liaisons frigorifiques, évacuation des condensats, raccordements : le travail d'un vrai professionnel du fluide.</p></div>
+    <div class="card rv" style="--d:.35s"><div class="ico"><svg class="i"><use href="#i-shield"/></svg></div><h3>Garantie décennale</h3><p>Assurance Responsabilité Civile et Professionnelle, ainsi que garantie décennale sur nos prestations.</p></div>
+  </div>
+  <div class="how">
+    <div class="n rv"><span class="k">PRINCIPE</span><h3>Une pompe à chaleur air-air</h3><p>Une unité extérieure capte les calories de l'air et les transfère à une ou plusieurs unités intérieures. Le cycle s'inverse selon la saison : l'appareil rafraîchit en été et chauffe en hiver.</p></div>
+    <div class="n rv" style="--d:.1s"><span class="k">AVANTAGE</span><h3>Un seul équipement</h3><p>Plus besoin de séparer climatisation et appoint de chauffage : un système unique, piloté à la télécommande, pour toute l'année.</p></div>
+    <div class="n rv" style="--d:.2s"><span class="k">CONFIGURATION</span><h3>Mono-split ou multi-split</h3><p>Une pièce à équiper, ou plusieurs : la solution est dimensionnée selon la surface, l'exposition et l'isolation de votre logement.</p></div>
+    <div class="n rv" style="--d:.3s"><span class="k">POSE</span><h3>Un travail de plombier-chauffagiste</h3><p>Fixation, passage des liaisons, évacuation des condensats et mise en service : une pose propre, pensée pour durer.</p></div>
+  </div>
+  <div class="use rv"><span><svg class="i"><use href="#i-home"/></svg> Maison individuelle</span><span><svg class="i"><use href="#i-building"/></svg> Appartement</span><span><svg class="i"><use href="#i-bed"/></svg> Chambres & séjour</span><span><svg class="i"><use href="#i-hat"/></svg> Extension & rénovation</span><span><svg class="i"><use href="#i-sun"/></svg> Complément d'une installation solaire</span></div>
+
+</section>
+
+<section id="methode">
+  <div class="split">
+    <div>
+      <div class="eyebrow rv">Installation clé en main</div>
+      <h2 class="rv">De l'étude à la mise en service.</h2>
+      <div class="steps">
+        <div class="step rv"><div><h3>Étude & devis gratuit</h3><p>Analyse de votre logement et de vos besoins, dimensionnement adapté.</p></div></div>
+        <div class="step rv" style="--d:.1s"><div><h3>Pose soignée</h3><p>Unités intérieure et extérieure, liaisons, évacuation : une installation propre et discrète.</p></div></div>
+        <div class="step rv" style="--d:.2s"><div><h3>Mise en service & conseils</h3><p>Réglages, prise en main, et suivi pour des années de confort.</p></div></div>
+      </div>
+    </div>
+    <div class="house rv">
+      <div class="ring"></div><div class="ring"></div><div class="ring"></div>
+      <svg viewBox="0 0 300 260" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round" style="color:var(--mode);transition:color .6s">
+        <path d="M30 130 150 30l120 100" stroke-dasharray="400" stroke-dashoffset="400"><animate attributeName="stroke-dashoffset" to="0" dur="1.6s" fill="freeze"/></path>
+        <path d="M55 115v115h190V115" stroke-dasharray="600" stroke-dashoffset="600"><animate attributeName="stroke-dashoffset" to="0" dur="2s" begin=".5s" fill="freeze"/></path>
+        <rect x="90" y="140" width="70" height="26" rx="8" fill="rgba(255,255,255,.9)" stroke="none"/>
+        <rect x="190" y="170" width="40" height="40" rx="6" stroke-width="2"/><circle cx="210" cy="190" r="12" stroke-width="2"><animateTransform attributeName="transform" type="rotate" from="0 210 190" to="360 210 190" dur="1.2s" repeatCount="indefinite"/></circle>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<section class="stats">
+  <div class="rv"><b data-n="30">0</b><span>km autour de Grabels pour les dépannages</span></div>
+  <div class="rv" style="--d:.1s"><b data-n="10">0</b><span>ans de garantie décennale</span></div>
+  <div class="rv" style="--d:.2s"><b data-n="34">0</b><span>Hérault : installations dans tout le département</span></div>
+  <div class="rv" style="--d:.3s"><b>100%</b><span>devis gratuit</span></div>
+</section>
+
+<section id="services">
+  <div class="eyebrow rv">Un artisan, tous vos besoins</div>
+  <h2 class="rv">Plomberie, chauffage & <span class="grad">solaire thermique</span>.</h2>
+  <div class="svc">
+    <a href="#contact" class="rv"><span style="font-size:30px"><svg class="i"><use href="#i-drops"/></svg></span><h3>Plomberie & rénovation</h3><p>Dépannage, rénovation et installation de plomberie.</p></a>
+    <a href="#contact" class="rv" style="--d:.1s"><span style="font-size:30px"><svg class="i"><use href="#i-flame"/></svg></span><h3>Chauffage</h3><p>Installation de chaudière gaz, dépannage chauffage.</p></a>
+    <a href="#contact" class="rv" style="--d:.2s"><span style="font-size:30px"><svg class="i"><use href="#i-sun"/></svg></span><h3>Chauffe-eau solaire</h3><p>Installation de chauffe-eau solaire individuel, dépannage et contrat d'entretien. Appellation Qualisol.</p></a>
+    <a href="#contact" class="rv" style="--d:.3s"><span style="font-size:30px"><svg class="i"><use href="#i-wind"/></svg></span><h3>Climatisation & PAC</h3><p>Installation de systèmes de climatisation et de pompes à chaleur.</p></a>
+  </div>
+</section>
+
+
+<section id="expertises">
+  <div class="eyebrow rv">Savoir-faire</div>
+  <h2 class="rv">Tout ce que nous réalisons <span class="grad">pour vous</span>.</h2>
+  <div class="tabs rv" id="tabs"><button class="on" data-t="0"><svg class="i"><use href="#i-wind"/></svg> Clim & énergies</button><button data-t="1"><svg class="i"><use href="#i-flame"/></svg> Chauffage</button><button data-t="2"><svg class="i"><use href="#i-drops"/></svg> Plomberie</button><button data-t="3"><svg class="i"><use href="#i-bath"/></svg> Salle de bain</button></div>
+  <div class="panel on"><div class="box"><h3>Climatisation réversible & PAC</h3><ul><li>Étude et installation de systèmes de climatisation</li><li>Pompes à chaleur</li><li>Chauffage et rafraîchissement dans un seul équipement</li></ul></div>
+  <div class="box"><h3>Chauffe-eau solaire individuel (CESI)</h3><ul><li>Étude de dimensionnement</li><li>Installation de votre chauffe-eau solaire individuel</li><li>Dépannage chauffe-eau solaire</li><li>Contrat d'entretien CESI</li></ul></div>
+  <div class="box"><h3>Solaire thermique</h3><ul><li>Appellation Qualisol pour les installations</li><li>Un département privilégié pour son ensoleillement : l'Hérault</li></ul></div></div>
+  <div class="panel"><div class="box"><h3>Travaux de chauffage</h3><ul><li>Remplacement de radiateurs électriques par un chauffage central</li><li>Extension du réseau de chauffage dans une nouvelle pièce</li><li>Création de plancher chauffant</li><li>Suppression d'un radiateur</li></ul></div>
+  <div class="box"><h3>Installation de chaudière</h3><ul><li>Remplacement à l'identique</li><li>Modification de l'emplacement</li><li>Passage d'une chaudière à ventouse à une chaudière à condensation, plus performante</li><li>Remise aux normes gaz avec certificat de conformité</li></ul></div>
+  <div class="box"><h3>Dépannage chauffage</h3><ul><li>Fuite d'eau sur le circuit de chauffage</li><li>Robinet de radiateur défectueux</li><li>Chauffage en panne malgré une chaudière entretenue</li><li>Professionnel du gaz (PGN-PGP) : certificat Qualigaz</li></ul></div></div>
+  <div class="panel"><div class="box"><h3>Plomberie en rénovation</h3><ul><li>Déplacement des tuyauteries de cuisine</li><li>Réseau d'eau et d'évacuation pour une extension</li><li>Robinet de puisage au fond du jardin</li><li>Remplacement d'un cumulus</li><li>Suppression d'un réseau en plomb (mise aux normes)</li><li>Réseau pour une future cuisine d'été</li></ul></div>
+  <div class="box"><h3>Dépannage plomberie</h3><ul><li>Fuite d'eau sur le réseau</li><li>Robinet ou siphon de cuisine qui fuit</li><li>Dépannage rapide d'un cumulus</li><li>Pression d'eau trop forte</li><li>Canalisations bouchées</li><li>WC qui perd de l'eau</li></ul></div></div>
+  <div class="panel"><div class="box"><h3>Salle de bain & salle d'eau</h3><ul><li>Création ou rénovation de salle d'eau</li><li>Remplacement de toute la robinetterie</li><li>Baignoire remplacée par une douche à l'italienne</li><li>Lavabo sur colonne remplacé par un meuble vasques</li></ul></div></div>
+</section>
+<section class="solar" id="solaire">
+  <div><div class="eyebrow rv">Solaire thermique · Qualisol</div>
+  <div class="big rv"><span data-n="70">0</span>%</div>
+  <h2 class="rv" style="font-size:clamp(26px,3vw,40px)">des besoins annuels en eau chaude couverts, jusqu'à 100% en été.</h2>
+  <p class="rv">Dans notre région méditerranéenne, et sur Montpellier, une installation solaire thermique permet de couvrir jusqu'à 70% des besoins annuels en eau chaude, et 100% des besoins en été. Les capteurs transmettent l'énergie du soleil à un fluide caloporteur, le glycol. Un chauffe-eau solaire peut être raccordé à une chaudière qui assure l'appoint ; un chauffe-eau électro-solaire peut remplacer un chauffe-eau électrique.</p></div>
+  <div class="flow rv">
+   <div><span><svg class="i"><use href="#i-sun"/></svg></span><p style="margin:0"><b>Capteurs solaires</b><small>Captent l'énergie quel que soit le climat</small></p></div>
+   <div><span><svg class="i"><use href="#i-flask"/></svg></span><p style="margin:0"><b>Fluide caloporteur (glycol)</b><small>Transmet la chaleur au ballon</small></p></div>
+   <div><span><svg class="i"><use href="#i-tank"/></svg></span><p style="margin:0"><b>Chauffe-eau solaire</b><small>Appoint gaz ou électrique si besoin</small></p></div>
+   <div><span><svg class="i"><use href="#i-drops"/></svg></span><p style="margin:0"><b>Eau chaude à la maison</b><small>Étude précise : orientation, dimensionnement, raccordement</small></p></div>
+  </div>
+</section>
+
+<section id="details">
+  <div class="eyebrow rv">Nos prestations en détail</div>
+  <h2 class="rv">Ce qui est <span class="grad">inclus</span>, point par point.</h2>
+  <div class="det rv">
+   <details open><summary><svg class="i"><use href="#i-sun"/></svg> Chauffe-eau solaire : l'installateur s'occupe de tout</summary><ul><li>Étude de dimensionnement selon votre configuration et vos besoins</li><li>Établissement d'un devis gratuit</li><li>Pose de votre chauffe-eau solaire</li><li>Contrat d'entretien solaire thermique</li><li>Dépannage de chauffe-eau solaire</li><li>Entreprise artisanale respectant l'appellation Qualisol</li></ul></details>
+   <details><summary><svg class="i"><use href="#i-flame"/></svg> Installation de chaudière</summary><p style="color:var(--mute)">Principalement chaudières gaz à condensation de petite puissance pour l'habitat individuel, avec étude de dimensionnement. Interventions dans tout l'Hérault.</p><ul><li>Remplacement de chaudière</li><li>Modification de l'emplacement</li><li>Changement du mode d'énergie, de fuel à gaz par exemple</li><li>Pose de chauffe-bain gaz</li><li>Suppression et recyclage de l'ancienne chaudière en déchetterie</li><li>Nettoyage du réseau de chauffage</li><li>Inhibiteur anticorrosif pour préserver l'installation</li><li>Mise aux normes et certificat de conformité Qualigaz</li></ul></details>
+   <details><summary><svg class="i"><use href="#i-wrench"/></svg> Dépannage chauffage</summary><p style="color:var(--mute)">Dépannage d'urgence des installations de chauffage, sur cuivre comme sur acier.</p><ul><li>Remplacement de chaudière gaz</li><li>Remplacement de radiateur</li><li>Réparation de fuite sur circuit de chauffage</li><li>Robinets thermostatiques à la place des robinets classiques</li><li>Installation de thermostat d'ambiance</li></ul></details>
+   <details><summary><svg class="i"><use href="#i-drops"/></svg> Plomberie neuf & rénovation</summary><ul><li>Installation ou dépose : baignoire, bidet, évier, douche, lavabos, WC, lave-mains</li><li>Robinets et mitigeurs thermostatiques</li><li>Cumulus, chauffe-eau électrique ou thermodynamique</li><li>Surpresseur</li><li>Plomberie dans le neuf et rénovation de logement</li><li>Adaptation pour une nouvelle cuisine ou salle de bain</li><li>Déplacement d'un lave-vaisselle ou lave-linge</li><li>Travaux de plomberie après sinistre</li></ul></details>
+   <details><summary><svg class="i"><use href="#i-bolt"/></svg> Dépannage plomberie rapide (Grabels, Montpellier & environs)</summary><ul><li>Panne de chauffe-eau</li><li>Robinet qui fuit</li><li>Fuite sur canalisation d'arrivée ou d'évacuation</li><li>Canalisation bouchée, mauvaise évacuation d'un lavabo</li><li>WC qui fuit : remplacement du mécanisme de chasse d'eau</li><li>Perte de pression aux robinets</li><li>Bruit dans les canalisations : anti-coup de bélier</li></ul></details>
+   <details><summary><svg class="i"><use href="#i-bath"/></svg> Salle de bain, clé en main ou juste la plomberie</summary><p style="color:var(--mute)">Devis gratuit. Médéric réalise le déplacement des arrivées et évacuations d'eau, la pose du bac à douche et de la colonne de douche. Bricoleur ? Vous pouvez ne lui confier que la plomberie et bénéficier de la garantie décennale. Pour une salle d'eau clé en main, il collabore avec d'autres artisans, dont un carreleur.</p></details>
+  </div>
+</section>
+<section id="zone" class="zone">
+  <div><div class="eyebrow rv">Zone d'intervention</div><h2 class="rv">Grabels, Montpellier & tout l'Hérault.</h2>
+  <p class="rv" style="color:var(--mute);margin-top:22px;line-height:1.7;max-width:480px">Dépannages dans un rayon de <b style="color:#fff">30 km autour de Grabels</b>. Pour les installations, comme la climatisation réversible, nous intervenons dans tout le département de l'Hérault selon le type de chantier.</p></div>
+  <div class="radar rv"><i></i><b></b><em><svg class="i"><use href="#i-pin"/></svg> Grabels · 30 km</em></div>
+</section>
+<section id="faq">
+  <div class="eyebrow rv">Questions fréquentes</div>
+  <h2 class="rv">La clim réversible, <span class="grad">on vous explique</span>.</h2>
+  <div class="faq rv">
+   <details open><summary>Qu'est-ce qu'une climatisation réversible ?</summary><p>C'est une pompe à chaleur air-air capable de produire du froid en été et de la chaleur en hiver avec le même appareil.</p></details>
+   <details><summary>Quelle puissance choisir ?</summary><p>Elle dépend de la surface, de l'exposition, de l'isolation et du nombre de pièces à équiper. C'est le but de l'étude gratuite : dimensionner l'installation sur mesure plutôt que de vendre un modèle standard.</p></details>
+   <details><summary>Faut-il une unité par pièce ?</summary><p>Selon votre projet, on installe un mono-split (une pièce) ou un multi-split (plusieurs unités intérieures reliées à une unité extérieure).</p></details>
+   <details><summary>Le devis est-il gratuit ?</summary><p>Oui, le devis est gratuit. Contactez-nous par téléphone au 06 63 25 45 04 ou via le formulaire.</p></details>
+   <details><summary>Êtes-vous assurés ?</summary><p>Oui : assurance Responsabilité Civile et Professionnelle, ainsi que garantie décennale sur nos prestations.</p></details>
+   <details><summary>Intervenez-vous près de chez moi ?</summary><p>Dépannages dans un rayon de 30 km autour de Grabels, et installations dans tout l'Hérault suivant le type de projet.</p></details>
+  </div>
+</section>
+<section class="contact" id="contact">
+  <div class="info">
+    <div class="eyebrow rv">Contact</div>
+    <h2 class="rv">Parlons de votre <span class="grad">projet clim</span>.</h2>
+    <div class="rv" style="margin-top:30px">
+      <p><b>Médéric Plomberie Solaire</b></p>
+      <p>580 route de Bel Air, 34790 Grabels</p>
+      <p><a href="tel:0663254504"><b>06 63 25 45 04</b></a></p>
+      <p><a href="mailto:contact@mederic-plomberie-solaire.fr">contact@mederic-plomberie-solaire.fr</a></p>
+      <p>Zone : 30 km autour de Grabels pour les dépannages, tout l'Hérault selon le type d'installation.</p>
+    </div>
+  </div>
+  <form class="rv" id="cf" novalidate autocomplete="on">
+    <input name="nom" placeholder="Nom *" required maxlength="80" autocomplete="name">
+    <input name="mail" type="email" placeholder="E-mail *" required maxlength="120" autocomplete="email">
+    <input name="tel" type="tel" placeholder="Téléphone" maxlength="20" inputmode="tel" autocomplete="tel">
+    <input class="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <textarea name="msg" placeholder="Votre projet de climatisation réversible…" maxlength="1500"></textarea>
+    <label style="font-size:13px;color:var(--mute);display:flex;gap:10px;align-items:flex-start"><input type="checkbox" name="ok" style="width:auto;margin-top:3px" required> J'accepte que ces informations servent uniquement à répondre à ma demande (voir Confidentialité).</label>
+    <button class="btn" type="submit">Demander mon devis gratuit</button>
+    <div class="fmsg" id="fm" role="status" aria-live="polite"></div>
+  </form>
+</section>
+<footer class="foot">Médéric Plomberie Solaire · RCS Montpellier 525 113 932 · Grabels (34)<br><br><button class="lk" data-d="d1">Mentions légales</button><button class="lk" data-d="d2">Confidentialité & cookies</button><button class="lk" data-d="d3">Garanties & rétractation</button></footer>
+<dialog id="d1"><h3>Mentions légales</h3><p><b>Éditeur :</b> Médéric Plomberie Solaire (EURL Médéric Dubreuil), 580 route de Bel Air, 34790 Grabels. RCS Montpellier 525 113 932. Tél. 06 63 25 45 04 · contact@mederic-plomberie-solaire.fr</p><p><b>Assurances :</b> Responsabilité Civile et Professionnelle, garantie décennale.</p><p><b>Qualifications :</b> Qualisol (solaire thermique), Professionnel du gaz (PGN-PGP).</p><p><b>Hébergeur :</b> GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis (GitHub Pages).</p><button class="btn ghost cl">Fermer</button></dialog>
+<dialog id="d2"><h3>Confidentialité & cookies</h3><p>Ce site n'utilise aucun cookie de suivi ni outil d'analyse. Le formulaire n'envoie vos informations (nom, e-mail, téléphone, message) que pour répondre à votre demande, via votre messagerie. Elles ne sont ni revendues ni utilisées à d'autres fins.</p><p>Les polices sont chargées depuis Google Fonts. Vous disposez d'un droit d'accès, de rectification et de suppression : contact@mederic-plomberie-solaire.fr.</p><button class="btn ghost cl">Fermer</button></dialog>
+<dialog id="d3"><h3>Garanties & rétractation</h3><p>Garantie légale de conformité et droit de rétractation selon les conditions applicables au contrat. Détails à compléter avec Médéric à partir de ses conditions actuelles.</p><button class="btn ghost cl">Fermer</button></dialog>
+<a class="call" href="tel:0663254504" aria-label="Appeler"><svg class="i"><use href="#i-phone"/></svg></a>
+
+<script>
+// marquee
+const words=['Climatisation réversible','Pompe à chaleur','Plomberie','Solaire thermique','Chauffage','Rénovation'];
+mq.innerHTML=(words.map(w=>`<span>${w}</span><span><em><svg class="i"><use href="#i-star"/></svg></em></span>`).join('')).repeat(2);
+// air streaks
+for(let i=0;i<22;i++){const s=document.createElement('span');s.style.left=(i/21*100)+'%';s.style.setProperty('--r',((i/21)*50-25)+'deg');s.style.animationDelay=(Math.random()*2.4)+'s';air.appendChild(s)}
+// mode switch
+const led=document.getElementById('led');
+document.querySelectorAll('#sw button').forEach(b=>b.onclick=()=>{
+  const heat=b.dataset.m==='heat';document.body.classList.toggle('heat',heat);
+  document.querySelectorAll('#sw button').forEach(x=>x.classList.toggle('on',x===b));
+  const from=parseInt(led.textContent),to=heat?23:20;let t=0;
+  const id=setInterval(()=>{t+=.08;led.innerHTML=Math.round(from+(to-from)*Math.min(t,1))+'<small>°C</small>';if(t>=1)clearInterval(id)},40);
+  initP();
+});
+// particle canvas
+const c=document.getElementById('fx'),x=c.getContext('2d');let P=[],W,H;
+function size(){W=c.width=c.offsetWidth;H=c.height=c.offsetHeight}
+function initP(){P=Array.from({length:70},()=>({x:Math.random()*W,y:Math.random()*H,r:Math.random()*2+.5,v:Math.random()*.6+.2}))}
+addEventListener('resize',()=>{size();initP()});size();initP();
+let mx=0,my=0;addEventListener('mousemove',e=>{mx=e.clientX;my=e.clientY});
+(function loop(){x.clearRect(0,0,W,H);const heat=document.body.classList.contains('heat');
+  x.fillStyle=heat?'rgba(255,140,80,.55)':'rgba(120,210,255,.55)';
+  P.forEach(p=>{p.y+=heat?-p.v:p.v;p.x+=Math.sin(p.y/60)*.3;const dx=p.x-mx,dy=p.y-my,d=Math.hypot(dx,dy);if(d<120){p.x+=dx/d*2;p.y+=dy/d*2}
+    if(p.y>H)p.y=0;if(p.y<0)p.y=H;x.beginPath();x.arc(p.x,p.y,p.r,0,7);x.fill()});
+  requestAnimationFrame(loop)})();
+// reveal + counters
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');e.target.querySelectorAll('[data-n]').forEach(n=>{const T=+n.dataset.n;let v=0;const k=setInterval(()=>{v+=Math.max(1,T/40);if(v>=T){v=T;clearInterval(k)}n.textContent=Math.round(v)},35)});io.unobserve(e.target)}}),{threshold:.2});
+document.querySelectorAll('.rv').forEach(e=>io.observe(e));
+// card spotlight
+document.querySelectorAll('.card').forEach(c=>c.addEventListener('mousemove',e=>{const r=c.getBoundingClientRect();c.style.setProperty('--mx',(e.clientX-r.left)+'px');c.style.setProperty('--my',(e.clientY-r.top)+'px')}));
+
+document.querySelectorAll('#tabs button').forEach(b=>b.onclick=()=>{document.querySelectorAll('#tabs button').forEach(x=>x.classList.toggle('on',x===b));document.querySelectorAll('.panel').forEach((p,i)=>p.classList.toggle('on',i==b.dataset.t))});
+
+document.querySelectorAll('.lk').forEach(b=>b.onclick=()=>document.getElementById(b.dataset.d).showModal());
+document.querySelectorAll('dialog').forEach(d=>{d.addEventListener('click',e=>{if(e.target===d||e.target.classList.contains('cl'))d.close()})});
+(function(){const f=document.getElementById('cf'),m=document.getElementById('fm');let last=0;
+f.addEventListener('submit',e=>{e.preventDefault();const v=n=>f.elements[n].value.replace(/[\u0000-\u001f\u007f]/g,' ').trim();
+ m.className='fmsg';if(f.elements.website.value){return}
+ if(Date.now()-last<8000){m.textContent='Merci de patienter quelques secondes.';return}
+ const nom=v('nom'),mail=v('mail'),tel=v('tel'),msg=f.elements.msg.value.trim();
+ if(nom.length<2){m.className='fmsg err';m.textContent='Indiquez votre nom.';return}
+ if(!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(mail)){m.className='fmsg err';m.textContent='E-mail invalide.';return}
+ if(tel&&!/^[0-9+().\s-]{6,20}$/.test(tel)){m.className='fmsg err';m.textContent='Téléphone invalide.';return}
+ if(!f.elements.ok.checked){m.className='fmsg err';m.textContent='Veuillez accepter la mention de confidentialité.';return}
+ last=Date.now();
+ const body='Nom : '+nom+'\nE-mail : '+mail+'\nTéléphone : '+tel+'\n\n'+msg;
+ location.href='mailto:contact@mederic-plomberie-solaire.fr?subject='+encodeURIComponent('Demande de devis - site web')+'&body='+encodeURIComponent(body.slice(0,1800));
+ m.className='fmsg ok';m.textContent='Votre messagerie s\'ouvre pour envoyer la demande. Merci !';});})();
+</script>
+</body>
+</html>

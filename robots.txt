@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://www.mederic-plomberie-solaire.fr/sitemap.xml

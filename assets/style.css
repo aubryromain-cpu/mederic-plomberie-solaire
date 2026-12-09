@@ -550,4 +550,9 @@ nav{background:rgba(11,19,32,.85)!important}
 .card,.house,.cmp,.room,.tool>*,.panel,.step,.det,details,.post,.pill2{background-color:rgba(255,255,255,.035)!important;background-image:none!important}
 .sub-hero{background:#0b1320!important}
 .sub-hero .glow,.sub-hero::before,.sub-hero::after,.hero::before,.hero::after,section::before,section::after{background-image:none!important}
+/* fonds photo pro, voile sombre pour la lisibilité */
+.hero,#solaire,#expertises,.contact{background-size:cover!important;background-position:center!important;background-repeat:no-repeat!important}
+.hero{background-image:linear-gradient(rgba(11,19,32,.78),rgba(11,19,32,.9)),url(../img/bg-hero.webp)!important}
+#solaire{background-image:linear-gradient(rgba(11,19,32,.8),rgba(11,19,32,.88)),url(../img/bg-solar.webp)!important}
+#expertises,.contact{background-image:linear-gradient(rgba(11,19,32,.86),rgba(11,19,32,.93)),url(../img/bg-plomb.webp)!important}
 

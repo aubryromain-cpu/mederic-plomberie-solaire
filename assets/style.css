@@ -608,4 +608,14 @@ html[data-theme=light] input[type=range]{height:6px;border-radius:6px}
 #solaire{display:block!important}
 #solaire .solar-top{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}
 @media(max-width:900px){#solaire .solar-top{grid-template-columns:1fr}}
+.labels{padding-block:40px!important}
+.lbrow{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.lb{display:flex;align-items:center;gap:18px;padding:16px 20px;border-radius:18px;border:1px solid rgba(128,140,160,.22);background:rgba(255,255,255,.035)}
+.lb img{height:62px;width:auto;border-radius:10px;background:#fff;padding:4px;flex:none}
+.lb .dec{width:62px;height:62px;flex:none;color:var(--mode)}
+.lb b{display:block;font:700 16px Sora}.lb small{display:block;color:var(--mute);font-size:13px;margin-top:3px;line-height:1.35}
+@media(max-width:900px){.lbrow{grid-template-columns:1fr}}
+html[data-theme=light] .lb{background:#fff;box-shadow:0 6px 24px -14px rgba(15,27,48,.25)}
+html[data-theme=light] .tls.on .nb{background:linear-gradient(135deg,var(--mode),var(--mode2));border-color:transparent;color:#fff}
+html[data-theme=light] .tls:not(.on) .nb{color:var(--txt)}
 

@@ -161,3 +161,8 @@ if(cmp){const out=h=>22+13*Math.exp(-Math.pow((h-15)/4,2)),sans=h=>25+7*Math.exp
  hr.addEventListener("input",upd);upd();
  const co=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){cmp.classList.add("draw");let h=7;const id=setInterval(()=>{h+=.12;hr.value=Math.min(h,12);upd();if(h>=12)clearInterval(id)},30);co.disconnect()}}),{threshold:.35});co.observe(cmp)}
 })();
+/* lien flottant devis : apparaît au scroll, disparaît sur la section contact */
+(function(){var f=document.getElementById("devisfloat");if(!f)return;var c=document.getElementById("contact"),h=document.getElementById("top");
+function u(){var y=window.scrollY,show=y>(innerHeight*.6),inC=false;if(c){var r=c.getBoundingClientRect();inC=r.top<innerHeight*.6&&r.bottom>0}
+f.classList.toggle("show",show&&!inC)}
+addEventListener("scroll",u,{passive:true});u()})();

@@ -618,4 +618,19 @@ html[data-theme=light] input[type=range]{height:6px;border-radius:6px}
 html[data-theme=light] .lb{background:#fff;box-shadow:0 6px 24px -14px rgba(15,27,48,.25)}
 html[data-theme=light] .tls.on .nb{background:linear-gradient(135deg,var(--mode),var(--mode2));border-color:transparent;color:#fff}
 html[data-theme=light] .tls:not(.on) .nb{color:var(--txt)}
+/* lien flottant devis */
+.devisfloat{position:fixed;right:100px;bottom:28px;z-index:60;display:flex;align-items:center;gap:10px;padding:14px 22px;border-radius:99px;font:700 14px Sora,sans-serif;color:#06101c;background:linear-gradient(135deg,var(--mode),var(--mode2));box-shadow:0 12px 30px -10px var(--mode);text-decoration:none;opacity:0;transform:translateY(20px);pointer-events:none;transition:opacity .4s,transform .4s}
+.devisfloat.show{opacity:1;transform:none;pointer-events:auto;animation:dvf 3.2s ease-in-out infinite}
+.devisfloat .i{width:16px;height:16px;transition:transform .3s}
+.devisfloat:hover .i{transform:translateX(4px)}
+@keyframes dvf{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+html[data-theme=light] .devisfloat{color:#fff}
+@media(max-width:640px){.devisfloat{right:88px;bottom:22px;padding:12px 16px;font-size:13px}}
+@media(prefers-reduced-motion:reduce){.devisfloat.show{animation:none}}
+.herolb{grid-template-columns:repeat(3,auto);gap:12px;margin-top:6px;justify-content:start}
+.herolb .lb{padding:10px 18px 10px 12px;border-radius:99px;gap:12px}
+.herolb .lb img{height:40px}.herolb .lb .dec{width:40px;height:40px}
+.herolb .lb b{font-size:14px}.herolb .lb small{font-size:11.5px;margin-top:1px}
+@media(max-width:1100px){.herolb{grid-template-columns:1fr}}
+.herolb{margin-top:26px!important}
 

@@ -670,4 +670,5 @@ html[data-theme=light] .ac{filter:drop-shadow(0 30px 30px rgba(15,27,48,.25))}
 html[data-theme=light] .hero-photo figcaption b{color:#fff!important}
 @media(max-width:900px){.hero-photo{justify-self:center;max-width:540px}.hero-photo>img{height:420px}}
 @media(max-width:480px){.hero-photo>img{height:360px}.hero-photo figcaption{padding:50px 20px 20px}.hero-photo figcaption b{font-size:20px}}
+.hero{grid-template-columns:1fr!important}
 

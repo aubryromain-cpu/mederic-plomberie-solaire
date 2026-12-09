@@ -555,4 +555,51 @@ nav{background:rgba(11,19,32,.85)!important}
 .hero{background-image:linear-gradient(rgba(11,19,32,.78),rgba(11,19,32,.9)),url(../img/bg-hero.webp)!important}
 #solaire{background-image:linear-gradient(rgba(11,19,32,.8),rgba(11,19,32,.88)),url(../img/bg-solar.webp)!important}
 #expertises,.contact{background-image:linear-gradient(rgba(11,19,32,.86),rgba(11,19,32,.93)),url(../img/bg-plomb.webp)!important}
+/* bouton thème */
+.themebtn{width:38px;height:38px;border-radius:50%;border:1px solid rgba(128,140,160,.35);background:rgba(128,140,160,.12);color:inherit;display:grid;place-items:center;cursor:pointer;margin:0 8px}
+.themebtn .i{width:18px;height:18px}
+.themebtn .ti-moon{display:none}
+html[data-theme=light] .themebtn .ti-moon{display:block}
+html[data-theme=light] .themebtn .i:not(.ti-moon){display:none}
+/* ===== thème clair ===== */
+html[data-theme=light]{--ink:#f5f7fb;--ink2:#ffffff;--txt:#0f1b30;--mute:#52627d;--cold:#0a84d6;--mode2:#1f5fd6;--hot:#e8590c;--sun:#d98a00;color-scheme:light}
+html[data-theme=light] body.heat{--mode:#e8590c;--mode2:#d6314a}
+html[data-theme=light],html[data-theme=light] body{background:#f5f7fb!important;color:var(--txt)}
+html[data-theme=light] .marq,html[data-theme=light] footer{background:#fff!important;border-color:rgba(15,27,48,.08)!important}
+html[data-theme=light] nav{background:rgba(255,255,255,.88)!important;border-color:rgba(15,27,48,.08)!important}
+html[data-theme=light] #mm,html[data-theme=light] #pre{background:#f5f7fb}
+html[data-theme=light] .card,html[data-theme=light] .house,html[data-theme=light] .cmp,html[data-theme=light] .room,html[data-theme=light] .tool>*,html[data-theme=light] .panel,html[data-theme=light] .step,html[data-theme=light] .det,html[data-theme=light] details,html[data-theme=light] .post,html[data-theme=light] .pill2{background-color:#fff!important;border-color:rgba(15,27,48,.1)!important;box-shadow:0 6px 24px -14px rgba(15,27,48,.25)}
+html[data-theme=light] .hero{background-image:linear-gradient(rgba(245,247,251,.9),rgba(245,247,251,.95)),url(../img/bg-hero.webp)!important}
+html[data-theme=light] #solaire{background-image:linear-gradient(rgba(245,247,251,.9),rgba(245,247,251,.94)),url(../img/bg-solar.webp)!important}
+html[data-theme=light] #expertises,html[data-theme=light] .contact{background-image:linear-gradient(rgba(245,247,251,.93),rgba(245,247,251,.96)),url(../img/bg-plomb.webp)!important}
+html[data-theme=light] h1,html[data-theme=light] h2,html[data-theme=light] h3,html[data-theme=light] b,html[data-theme=light] strong,html[data-theme=light] .info b,html[data-theme=light] .wm b,html[data-theme=light] .lead strong{color:var(--txt)!important}
+html[data-theme=light] .grad,html[data-theme=light] .grad b{color:transparent!important}
+html[data-theme=light] .wm small{color:var(--mute)}
+html[data-theme=light] nav a,html[data-theme=light] nav ul{color:var(--mute)}
+html[data-theme=light] .panel li,html[data-theme=light] .det li,html[data-theme=light] .card p,html[data-theme=light] .step p,html[data-theme=light] .how p,html[data-theme=light] .solar p,html[data-theme=light] details p,html[data-theme=light] .info p,html[data-theme=light] .tls p,html[data-theme=light] .prose,html[data-theme=light] .prose p{color:#3a4b66!important}
+html[data-theme=light] .btn:not(.ghost){color:#fff}
+html[data-theme=light] .btn.ghost,html[data-theme=light] .tag,html[data-theme=light] .use span,html[data-theme=light] .switch{background:rgba(15,27,48,.05);border-color:rgba(15,27,48,.14);color:var(--txt)}
+html[data-theme=light] .switch button{color:var(--txt)}.switch button.on{color:#fff}
+html[data-theme=light] .switch button.on{color:#fff}
+html[data-theme=light] .tls .nb{background:#fff;border-color:rgba(15,27,48,.2);box-shadow:0 0 0 6px #f5f7fb}
+html[data-theme=light] .tls.on .nb{color:#fff;box-shadow:0 0 0 6px #f5f7fb}
+html[data-theme=light] .tl::before{background:rgba(15,27,48,.14)}
+html[data-theme=light] input,html[data-theme=light] select,html[data-theme=light] textarea,html[data-theme=light] dialog{background:#fff;color:var(--txt);border-color:rgba(15,27,48,.18)}
+html[data-theme=light] .stats b,html[data-theme=light] .solar .big{-webkit-text-fill-color:transparent}
+html[data-theme=light] .air span{opacity:.5}
+html[data-theme=light] .zone,html[data-theme=light] .radar{color:var(--txt)}
+html[data-theme=light] #fx{opacity:.15}
+html[data-theme=light] .ac-body{box-shadow:0 30px 60px -24px rgba(15,27,48,.35)}
+html[data-theme=light] .marq div,html[data-theme=light] .plt b,html[data-theme=light] .fld label,html[data-theme=light] .fld legend,html[data-theme=light] .rev .who,html[data-theme=light] .fcols h4,html[data-theme=light] .lang a.on,html[data-theme=light] nav ul a:hover,html[data-theme=light] #mm a{color:var(--txt)}
+html[data-theme=light] .rev p,html[data-theme=light] .prose li,html[data-theme=light] .solar p{color:#3a4b66}
+html[data-theme=light] .lang a.on{border-color:rgba(15,27,48,.3)}
+html[data-theme=light] .seg label,html[data-theme=light] .tiles label,html[data-theme=light] .chips span,html[data-theme=light] .tabs button,html[data-theme=light] .rev,html[data-theme=light] .brands>*{color:var(--txt);border-color:rgba(15,27,48,.14)}
+html[data-theme=light] .rev,html[data-theme=light] .tiles label{background:#fff!important}
+html[data-theme=light] .brands img{filter:grayscale(1) brightness(.6)}
+html[data-theme=light] .ico .i,html[data-theme=light] .pill2 .dotb .i{color:#fff}
+html[data-theme=light] .tabs button.on,html[data-theme=light] .seg input:checked+label{color:#fff}
+html[data-theme=light] input[type=range]{background:rgba(15,27,48,.14)}
+html[data-theme=light] input[type=range]::-webkit-slider-runnable-track{background:rgba(15,27,48,.14)}
+html[data-theme=light] .tool>*:not(:first-child){background:transparent!important;box-shadow:none!important;border:0!important}
+html[data-theme=light] svg circle[stroke],html[data-theme=light] .gauge circle:first-child{stroke-opacity:1}
 

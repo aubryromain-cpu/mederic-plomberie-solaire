@@ -13,11 +13,16 @@ window.MEDERIC_CONFIG = {
      Indiquez le nom de domaine du site, ex. "mederic-plomberie-solaire.fr".
      Vide = aucune mesure. Le "Do Not Track" du navigateur est respecté. */
   ANALYTICS_DOMAIN: "",
+  /* --- Coordonnées et services optionnels --- */
+  WHATSAPP_PHONE: "33663254504",
+  GOOGLE_REVIEW_URL: "",
+  PHOTO_UPLOAD_ENDPOINT: "",
+  CLIENT_PORTAL_URL: "",
+  OPENING_HOURS: {},
 
-  /* --- Affiche des emplacements pointillés tant que les contenus réels
-         (photos, avis, marques) ne sont pas renseignés.
-         Passez à false pour les masquer en production. --- */
-  SHOW_PLACEHOLDERS: true,
+  /* Les contenus de preuve sociale ne sont affichés que lorsqu'ils sont
+     renseignés avec des informations et visuels réels. */
+  SHOW_PLACEHOLDERS: false,
 
   /* --- Marques posées : { name: "Daikin", logo: "img/daikin.webp" } --- */
   BRANDS: [],
@@ -26,6 +31,17 @@ window.MEDERIC_CONFIG = {
   REVIEWS: [],
 
   /* --- Réalisations avant/après :
-     { before: "img/avant1.webp", after: "img/apres1.webp", caption: "Clim 2 pièces à Grabels" } --- */
-  GALLERY: []
+     { before: "img/avant1.webp", after: "img/apres1.webp", caption: "Clim 2 pièces à Grabels",
+       title: "Installation multi-split", description: "...", date: "2026" } --- */
+  GALLERY: [],
+
+  /* Documents réellement détenus par l'entreprise : { title, url, type } */
+  CERTIFICATES: [],
+
+  /* Chiffres vérifiés : { value, suffix, label } */
+  BUSINESS_STATS: [],
+
+  /* Modèles saisis depuis leurs fiches fabricants. Les outils restent vides
+     tant qu'aucune donnée vérifiée n'est configurée. */
+  MODELS: []
 };

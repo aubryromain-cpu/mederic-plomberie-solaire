@@ -11,7 +11,8 @@ const clean=s=>String(s||"").replace(/[\u0000-\u001f\u007f]/g," ").trim();
 const svgi=n=>{const s=document.createElementNS("http://www.w3.org/2000/svg","svg");s.setAttribute("class","i");const u=document.createElementNS("http://www.w3.org/2000/svg","use");u.setAttribute("href","#i-"+n);s.appendChild(u);return s};
 
 /* ---------- analytics (sans cookies, opt-in via config) ---------- */
-if(C.ANALYTICS_DOMAIN&&navigator.doNotTrack!=="1"){const s=document.createElement("script");s.defer=true;s.src="https://plausible.io/js/script.js";s.setAttribute("data-domain",C.ANALYTICS_DOMAIN);document.head.appendChild(s)}
+window.MEDERIC_LOAD_ANALYTICS=()=>{if(C.ANALYTICS_DOMAIN&&navigator.doNotTrack!=="1"&&localStorage.getItem("mederic-consent")==="accepted"&&!document.querySelector('[data-mederic-analytics]')){const s=document.createElement("script");s.defer=true;s.src="https://plausible.io/js/script.js";s.dataset.domain=C.ANALYTICS_DOMAIN;s.dataset.medericAnalytics="";document.head.appendChild(s)}};
+try{if(localStorage.getItem("mederic-consent")==="accepted")window.MEDERIC_LOAD_ANALYTICS()}catch(e){}
 
 /* ---------- bandeau urgence ---------- */
 try{if(sessionStorage.getItem("noub"))document.documentElement.classList.add("noub")}catch(e){}
@@ -63,6 +64,18 @@ async function send(type,fields){
   location.href="mailto:contact@mederic-plomberie-solaire.fr?subject="+encodeURIComponent("Site web – "+type)+"&body="+encodeURIComponent(body.slice(0,1800));return "mailto"}
  const r=await fetch(C.FORM_ENDPOINT,{method:"POST",headers:{"Content-Type":"application/json",Accept:"application/json"},body:JSON.stringify(Object.assign({access_key:C.WEB3FORMS_KEY,subject:"Site web – "+type,from_name:data.nom||"Site web",botcheck:""},data))});
  const j=await r.json();if(!j.success)throw new Error("fail");return "ok"}
+window.MEDERIC_SEND=send;
+async function sendWithPhotos(type,fields,files){
+ if(!C.PHOTO_UPLOAD_ENDPOINT)throw new Error("photos");
+ if(Date.now()-lastSend<8000)throw new Error("wait");lastSend=Date.now();
+ const data=new FormData();
+ Object.entries(fields).forEach(([k,v])=>data.append(k,clean(v).slice(0,1500)));
+ data.append("subject","Site web – "+type);data.append("from_name",fields.nom||"Site web");
+ if(C.WEB3FORMS_KEY)data.append("access_key",C.WEB3FORMS_KEY);
+ files.forEach(f=>data.append("photos[]",f,f.name));
+ const r=await fetch(C.PHOTO_UPLOAD_ENDPOINT,{method:"POST",body:data,headers:{Accept:"application/json"}});
+ const j=await r.json();if(!r.ok||!j.success)throw new Error("fail");return "ok";
+}
 const okMail=s=>/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(s),okTel=s=>/^[0-9+().\s-]{6,20}$/.test(s);
 
 /* ---------- formulaire devis 3 étapes ---------- */
@@ -77,9 +90,12 @@ if(wz){let step=0;const steps=$$(".wstep",wz),bar=$(".wbar i",wz),lab=$$(".wstep
   const nom=clean(f.nom.value),mail=clean(f.mail.value),tel=clean(f.tel.value);
   if(nom.length<2)return err(T.name);if(!okMail(mail))return err(T.mail);if(!tel||!okTel(tel))return err(T.telreq);if(!f.ok.checked)return err(T.consent);
   msg.className="fmsg";msg.textContent=T.sending;
-  try{const r=await send("Devis",{projet:f.projet.value,logement:f.logement.value,surface:f.surface.value+" m²",ville:f.ville.value,delai:f.delai.value,nom,mail,tel,message:f.msg.value});
+  try{const fields={projet:f.projet.value,logement:f.logement.value,surface:f.surface.value+" m²",ville:f.ville.value,delai:f.delai.value,nom,mail,tel,message:f.msg.value,formule:f.formule.value,dateSouhaitee:f.dateSouhaitee.value};
+   const files=Array.from(f.photos?.files||[]);
+   if(files.length&&(files.length>5||files.some(file=>file.size>5*1024*1024)))return err(lang==="fr"?"Choisissez au plus 5 photos de moins de 5 Mo chacune.":"Choose up to 5 photos, each under 5 MB.");
+   const r=files.length?await sendWithPhotos("Devis",fields,files):await send("Devis",fields);
    if(r==="ok"){form.style.display="none";$(".wbar",wz).style.display="none";$(".wsteps",wz).style.display="none";done.style.display="block"}else{msg.className="fmsg ok";msg.textContent=T.mailto}}
-  catch(x){err(x.message==="wait"?T.wait:T.fail)}});
+  catch(x){err(x.message==="wait"?T.wait:x.message==="photos"?(lang==="fr"?"L’envoi de photos n’est pas configuré ; envoyez-les via WhatsApp.":"Photo upload is not configured; please send them via WhatsApp."):T.fail)}});
  const sv=$("#wsurf"),so=$("#wsurfo");if(sv)sv.oninput=()=>so.textContent=sv.value+" m²";
  window.__fillQuote=(proj,m,surf)=>{const f=wz.querySelector("form").elements;const r=$$('input[name=projet]',wz).find(x=>x.value===proj);if(r)r.checked=true;if(m)f.msg.value=m;if(surf&&sv){sv.value=surf;so.textContent=surf+" m²"}};
  show(0)}
@@ -127,7 +143,7 @@ if(gal){let items=(C.GALLERY||[]).slice(0,6),ph=false;if(!items.length){if(!C.SH
 
 /* ---------- avis ---------- */
 const rv=$("#revs");
-if(rv){const L=C.REVIEWS||[];if(!L.length&&!C.SHOW_PLACEHOLDERS){const s=$("#avis");if(s)s.remove();$$('a[href="#avis"]').forEach(a=>a.remove())}
+if(rv){const L=C.REVIEWS||[];if(!L.length&&!C.SHOW_PLACEHOLDERS&&!C.GOOGLE_REVIEW_URL){const s=$("#avis");if(s)s.remove();$$('a[href="#avis"]').forEach(a=>a.remove())}
  else{(L.length?L:[1,2,3]).forEach(x=>{const d=document.createElement("div");d.className="rev"+(L.length?"":" ph");const st=document.createElement("div");st.className="stars";for(let i=0;i<(L.length?clamp(+x.stars||5,1,5):5);i++)st.appendChild(svgi("star"));
   const p=document.createElement("p");p.textContent=L.length?"« "+clean(x.text)+" »":T.ph_rev;const w=document.createElement("div");w.className="who";w.textContent=L.length?clean(x.name):T.ph_rev2;if(L.length&&x.city){const s=document.createElement("small");s.textContent=clean(x.city);w.appendChild(s)}
   d.append(st,p,w);rv.appendChild(d)})}}
@@ -166,3 +182,4 @@ if(cmp){const out=h=>22+13*Math.exp(-Math.pow((h-15)/4,2)),sans=h=>25+7*Math.exp
 function u(){var y=window.scrollY,show=y>(innerHeight*.6),inC=false;if(c){var r=c.getBoundingClientRect();inC=r.top<innerHeight*.6&&r.bottom>0}
 f.classList.toggle("show",show&&!inC)}
 addEventListener("scroll",u,{passive:true});u()})();
+const featureLoader=document.createElement("script");featureLoader.src=new URL("features.js",document.currentScript.src).href;featureLoader.defer=true;document.head.appendChild(featureLoader);

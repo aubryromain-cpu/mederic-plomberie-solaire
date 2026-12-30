@@ -29,7 +29,7 @@
 <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="fonts/sora-latin.woff2" as="font" type="font/woff2" crossorigin>
 <script src="assets/theme.js?v=20261217a"></script>
-<link rel="stylesheet" href="assets/style.css?v=20261230c">
+<link rel="stylesheet" href="assets/style.css?v=20261230b">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": ["HVACBusiness", "Plumber"], "name": "Médéric Plomberie Climatisation", "legalName": "EURL Médéric Dubreuil", "description": "Pose de climatisation réversible, plomberie, chauffage, chauffe-eau solaire et rénovation à Grabels, Montpellier et dans l'Hérault.", "url": "https://www.mederic-plomberie-solaire.fr/", "telephone": "+33663254504", "email": "contact@mederic-plomberie-solaire.fr", "image": "https://www.mederic-plomberie-solaire.fr/img/og.png", "address": {"@type": "PostalAddress", "streetAddress": "580 route de Bel Air", "postalCode": "34790", "addressLocality": "Grabels", "addressRegion": "Occitanie", "addressCountry": "FR"}, "areaServed": [{"@type": "City", "name": "Grabels"}, {"@type": "City", "name": "Montpellier"}, {"@type": "City", "name": "Castelnau-le-Lez"}, {"@type": "City", "name": "Juvignac"}, {"@type": "AdministrativeArea", "name": "Hérault"}], "identifier": "SIREN 525113932", "knowsAbout": ["Climatisation réversible", "Pompe à chaleur", "Chauffe-eau solaire", "Plomberie", "Chauffage"]}</script>
 </head>
 <body>
@@ -54,50 +54,21 @@
 <div id="mm" role="dialog" aria-label="Menu"><a href="index.html#clim" style="--i:0">Climatisation</a><a href="index.html#simulateur" style="--i:1">Simulateur</a><a href="index.html#solaire" style="--i:2">Solaire</a><a href="index.html#expertises" style="--i:3">Expertises</a><a href="index.html#zone" style="--i:4">Zone</a><a href="blog/index.html" style="--i:5">Blog</a><a href="index.html#contact" style="--i:6">Contact</a><div class="mmf">06 63 25 45 04 · contact@mederic-plomberie-solaire.fr</div><div class="lang" role="group" aria-label="Langue"><a href="index.html" hreflang="fr" lang="fr" class="on">FR</a><a href="en/index.html" hreflang="en" lang="en" class="">EN</a></div></div>
 <header class="hero hero-showcase" id="top">
   <canvas id="fx" aria-hidden="true"></canvas><div class="glow"></div>
-  <div class="hero-copy">
-    <div class="hero-kicker"><span>CLIMATISATION RÉVERSIBLE</span><i></i><span>GRABELS · HÉRAULT</span></div>
-    <h1>Frais l’été.<br>Chaud l’hiver.<br><em>Bien posé.</em></h1>
-    <p class="lead">Étude, installation et mise en service par un artisan de Grabels. Un seul interlocuteur, du premier rendez-vous à la fin du chantier.</p>
-    <div class="cta"><a class="btn" href="#contact">Parler de mon projet<svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a><a class="btn ghost" href="#simulateur"><svg class="i" aria-hidden="true"><use href="#i-calc"/></svg>Estimer ma puissance</a></div>
+  <div>
+    <div class="herologo"><svg class="mk"><use href="#mark"/></svg><div class="wm big"><b>MÉDÉRIC</b><small>Plomberie · Climatisation</small></div></div>
+    <div class="tag"><i></i> Artisan local <span>·</span> Grabels, Montpellier & Hérault</div>
+    <h1><span class="w"><b>Le confort,</b></span><br><span class="w"><b class="grad">ça se pose.</b></span></h1>
+    <p class="lead">Climatisation réversible et plomberie soignées à Grabels, Montpellier et alentour. <strong>Une étude claire, une pose propre, un artisan qui suit votre chantier.</strong></p>
+    <div class="cta"><a class="btn" href="#contact">Parler de mon projet<svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a><a class="btn ghost" href="#simulateur"><svg class="i" aria-hidden="true"><use href="#i-calc"/></svg>Estimer ma puissance</a><a class="hero-phone" href="tel:+33663254504"><svg class="i" aria-hidden="true"><use href="#i-phone"/></svg>06 63 25 45 04</a></div>
     <div class="lbrow herolb">
   <div class="lb"><img src="img/gaz.webp" alt="PGN PGP" width="86" height="70" loading="lazy"><span><b>PGN · PGP</b><small>Professionnel du gaz naturel et propane</small></span></div>
   <div class="lb"><svg class="dec" viewBox="0 0 64 64" aria-hidden="true"><path d="M32 4 54 12v18c0 15-9 25-22 30C19 55 10 45 10 30V12z" fill="none" stroke="currentColor" stroke-width="3"/><path d="m21 32 8 8 15-17" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg><span><b>Garantie décennale</b><small>Responsabilité civile et professionnelle</small></span></div>
 </div>
   </div>
-  <figure class="hero-diagram">
-    <div class="diagram-head"><span>LE PRINCIPE</span><span>01 — 04</span></div>
-    <svg class="heat-pump-drawing" viewBox="0 0 640 420" role="img" aria-labelledby="heat-title heat-desc">
-      <title id="heat-title">Fonctionnement d’une climatisation réversible</title>
-      <desc id="heat-desc">Un appareil intérieur et une unité extérieure échangent la chaleur pour rafraîchir ou chauffer la pièce.</desc>
-      <defs>
-        <pattern id="plan-grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#315f6e" stroke-opacity=".08" stroke-width="1"/></pattern>
-        <marker id="arrow-cool" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0 0 8 4 0 8" fill="none" stroke="#568b99" stroke-width="1.5"/></marker>
-        <marker id="arrow-warm" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0 0 8 4 0 8" fill="none" stroke="#bd6b45" stroke-width="1.5"/></marker>
-      </defs>
-      <rect width="640" height="420" fill="url(#plan-grid)"/>
-      <path d="M40 54H600M40 366H600" stroke="#315f6e" stroke-opacity=".2"/>
-      <text x="58" y="83" class="drawing-label">INTÉRIEUR</text>
-      <text x="460" y="83" class="drawing-label">EXTÉRIEUR</text>
-      <path d="M406 54V366" stroke="#315f6e" stroke-width="2"/>
-      <path d="M416 54V366" stroke="#315f6e" stroke-opacity=".18"/>
-      <rect x="102" y="120" width="220" height="62" rx="5" fill="#fffdf8" stroke="#315f6e" stroke-width="2"/>
-      <path d="M119 138H304M119 149H304M119 160H304" stroke="#315f6e" stroke-opacity=".3" stroke-width="2"/>
-      <circle cx="292" cy="132" r="3" fill="#bd6b45"/>
-      <path d="M322 150H406V228H446" fill="none" stroke="#315f6e" stroke-width="3"/>
-      <path d="M322 158H396V236H446" fill="none" stroke="#bd6b45" stroke-width="2"/>
-      <rect x="446" y="184" width="118" height="148" rx="8" fill="#e8e4d9" stroke="#315f6e" stroke-width="2"/>
-      <circle cx="505" cy="252" r="38" fill="none" stroke="#315f6e" stroke-width="2"/>
-      <circle cx="505" cy="252" r="5" fill="#315f6e"/>
-      <path d="M505 217V247M535 252H510M505 287V257M475 252H500" stroke="#315f6e" stroke-width="2"/>
-      <path d="M156 230C111 246 115 286 160 296" fill="none" stroke="#568b99" stroke-width="3" marker-end="url(#arrow-cool)"/>
-      <path d="M248 296C293 280 289 240 244 230" fill="none" stroke="#bd6b45" stroke-width="3" marker-end="url(#arrow-warm)"/>
-      <text x="119" y="337" class="drawing-note">L’air de la pièce</text>
-      <text x="450" y="352" class="drawing-note">Unité extérieure</text>
-      <path d="M52 390H588" stroke="#315f6e" stroke-opacity=".2"/>
-      <circle cx="61" cy="390" r="4" fill="#bd6b45"/>
-      <text x="76" y="395" class="drawing-foot">LA CHALEUR CHANGE DE SENS SELON LA SAISON</text>
-    </svg>
-    <figcaption><span class="mode-chip"><i class="cool-dot"></i> ÉTÉ <b>La chaleur sort</b></span><span class="mode-chip"><i class="warm-dot"></i> HIVER <b>La chaleur entre</b></span></figcaption>
+  <figure class="hero-photo">
+    <img src="img/hero-ac.webp" alt="Climatisation réversible installée dans un salon lumineux" width="1000" height="1241" fetchpriority="high">
+    <div class="hero-photo-stamp"><span>ARTISAN LOCAL</span><b>Grabels · Montpellier</b></div>
+    <figcaption><span>UNE INSTALLATION · QUATRE SAISONS</span><b>La fraîcheur l’été.<br>La chaleur l’hiver.</b><small>Étude et pose par Médéric</small></figcaption>
   </figure>
 </header>
 <div class="marq" aria-hidden="true"><div id="mq" data-words="Climatisation réversible|Pompe à chaleur|Plomberie|Solaire thermique|Chauffage|Rénovation"></div></div>

@@ -2,7 +2,7 @@
 <html lang="fr">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' https://plausible.io; style-src 'self'; style-src-attr 'unsafe-inline'; font-src 'self'; img-src 'self' data:; connect-src 'self' https://api.web3forms.com https://plausible.io; form-action 'self' mailto:; base-uri 'none'; object-src 'none'; frame-src 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' https://plausible.io; style-src 'self'; style-src-attr 'unsafe-inline'; font-src 'self'; img-src 'self' data:; media-src 'self' https://prive.qualit-enr.org; connect-src 'self' https://api.web3forms.com https://plausible.io; form-action 'self' mailto:; base-uri 'none'; object-src 'none'; frame-src 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#0b1320">
@@ -29,7 +29,7 @@
 <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="fonts/sora-latin.woff2" as="font" type="font/woff2" crossorigin>
 <script src="assets/theme.js?v=20261217a"></script>
-<link rel="stylesheet" href="assets/style.css?v=20261217a">
+<link rel="stylesheet" href="assets/style.css?v=20261230b">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": ["HVACBusiness", "Plumber"], "name": "Médéric Plomberie Climatisation", "legalName": "EURL Médéric Dubreuil", "description": "Pose de climatisation réversible, plomberie, chauffage, chauffe-eau solaire et rénovation à Grabels, Montpellier et dans l'Hérault.", "url": "https://www.mederic-plomberie-solaire.fr/", "telephone": "+33663254504", "email": "contact@mederic-plomberie-solaire.fr", "image": "https://www.mederic-plomberie-solaire.fr/img/og.png", "address": {"@type": "PostalAddress", "streetAddress": "580 route de Bel Air", "postalCode": "34790", "addressLocality": "Grabels", "addressRegion": "Occitanie", "addressCountry": "FR"}, "areaServed": [{"@type": "City", "name": "Grabels"}, {"@type": "City", "name": "Montpellier"}, {"@type": "City", "name": "Castelnau-le-Lez"}, {"@type": "City", "name": "Juvignac"}, {"@type": "AdministrativeArea", "name": "Hérault"}], "identifier": "SIREN 525113932", "knowsAbout": ["Climatisation réversible", "Pompe à chaleur", "Chauffe-eau solaire", "Plomberie", "Chauffage"]}</script>
 </head>
 <body>
@@ -52,19 +52,24 @@
   <div class="navr"><div class="lang" role="group" aria-label="Langue"><a href="index.html" hreflang="fr" lang="fr" class="on">FR</a><a href="en/index.html" hreflang="en" lang="en" class="">EN</a></div><button class="themebtn" type="button" aria-label="Basculer thème clair / sombre"><svg class="i ti-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg><svg class="i" aria-hidden="true"><use href="#i-sun"/></svg></button><a class="btn callnav sm" href="tel:+33663254504"><svg class="i" aria-hidden="true"><use href="#i-phone"/></svg>06 63 25 45 04</a><button class="burger" id="mmbtn" aria-label="Menu" aria-expanded="false" aria-controls="mm"><span></span><span></span><span></span></button></div>
 </nav>
 <div id="mm" role="dialog" aria-label="Menu"><a href="index.html#clim" style="--i:0">Climatisation</a><a href="index.html#simulateur" style="--i:1">Simulateur</a><a href="index.html#solaire" style="--i:2">Solaire</a><a href="index.html#expertises" style="--i:3">Expertises</a><a href="index.html#zone" style="--i:4">Zone</a><a href="blog/index.html" style="--i:5">Blog</a><a href="index.html#contact" style="--i:6">Contact</a><div class="mmf">06 63 25 45 04 · contact@mederic-plomberie-solaire.fr</div><div class="lang" role="group" aria-label="Langue"><a href="index.html" hreflang="fr" lang="fr" class="on">FR</a><a href="en/index.html" hreflang="en" lang="en" class="">EN</a></div></div>
-<header class="hero" id="top">
+<header class="hero hero-showcase" id="top">
   <canvas id="fx" aria-hidden="true"></canvas><div class="glow"></div>
   <div>
     <div class="herologo"><svg class="mk"><use href="#mark"/></svg><div class="wm big"><b>MÉDÉRIC</b><small>Plomberie · Climatisation</small></div></div>
-    <div class="tag"><i></i> Grabels · Montpellier · Hérault <span id="openStatus" class="open-status"></span></div>
-    <h1><span class="w"><b>Votre</b></span> <span class="w"><b style="animation-delay:2.6s">confort,</b></span><br><span class="w"><b style="animation-delay:2.7s" class="grad">chaud&nbsp;ou</b></span><br><span class="w"><b style="animation-delay:2.8s" class="grad">froid.</b></span></h1>
-    <p class="lead">Spécialiste de la <strong style="color:#fff">pose de climatisation réversible</strong> : une seule installation pour rafraîchir l'été et chauffer l'hiver. Étude, pose soignée, garantie décennale.</p>
-    <div class="cta"><a class="btn" href="#contact">Devis gratuit<svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a><a class="btn ghost" href="#simulateur"><svg class="i" aria-hidden="true"><use href="#i-calc"/></svg>Simuler ma puissance</a><a class="btn ghost" href="#outils">Tous les outils</a><button class="btn ghost" data-cb><svg class="i" aria-hidden="true"><use href="#i-phone"/></svg>Être rappelé</button><button class="btn ghost" data-booking>Demander un rendez-vous</button></div>
+    <div class="tag"><i></i> Artisan local <span>·</span> Grabels, Montpellier & Hérault</div>
+    <h1><span class="w"><b>Le confort,</b></span><br><span class="w"><b class="grad">ça se pose.</b></span></h1>
+    <p class="lead">Climatisation réversible et plomberie soignées à Grabels, Montpellier et alentour. <strong>Une étude claire, une pose propre, un artisan qui suit votre chantier.</strong></p>
+    <div class="cta"><a class="btn" href="#contact">Parler de mon projet<svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a><a class="btn ghost" href="#simulateur"><svg class="i" aria-hidden="true"><use href="#i-calc"/></svg>Estimer ma puissance</a><a class="hero-phone" href="tel:+33663254504"><svg class="i" aria-hidden="true"><use href="#i-phone"/></svg>06 63 25 45 04</a></div>
     <div class="lbrow herolb">
   <div class="lb"><img src="img/gaz.webp" alt="PGN PGP" width="86" height="70" loading="lazy"><span><b>PGN · PGP</b><small>Professionnel du gaz naturel et propane</small></span></div>
   <div class="lb"><svg class="dec" viewBox="0 0 64 64" aria-hidden="true"><path d="M32 4 54 12v18c0 15-9 25-22 30C19 55 10 45 10 30V12z" fill="none" stroke="currentColor" stroke-width="3"/><path d="m21 32 8 8 15-17" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg><span><b>Garantie décennale</b><small>Responsabilité civile et professionnelle</small></span></div>
 </div>
   </div>
+  <figure class="hero-photo">
+    <img src="img/hero-ac.webp" alt="Climatisation réversible installée dans un salon lumineux" width="1000" height="1241" fetchpriority="high">
+    <div class="hero-photo-stamp"><span>ARTISAN LOCAL</span><b>Grabels · Montpellier</b></div>
+    <figcaption><span>UNE INSTALLATION · QUATRE SAISONS</span><b>La fraîcheur l’été.<br>La chaleur l’hiver.</b><small>Étude et pose par Médéric</small></figcaption>
+  </figure>
 </header>
 <div class="marq" aria-hidden="true"><div id="mq" data-words="Climatisation réversible|Pompe à chaleur|Plomberie|Solaire thermique|Chauffage|Rénovation"></div></div>
 
@@ -82,6 +87,22 @@
     <div class="n rv" style="--d:.1s"><span class="k">AVANTAGE</span><h3>Un seul équipement</h3><p>Plus besoin de séparer climatisation et appoint de chauffage : un système unique, piloté à la télécommande, pour toute l'année.</p></div>
     <div class="n rv" style="--d:.2s"><span class="k">CONFIGURATION</span><h3>Mono-split ou multi-split</h3><p>Une pièce à équiper, ou plusieurs : la solution est dimensionnée selon la surface, l'exposition et l'isolation de votre logement.</p></div>
     <div class="n rv" style="--d:.3s"><span class="k">POSE</span><h3>Un travail de plombier-chauffagiste</h3><p>Fixation, passage des liaisons, évacuation des condensats et mise en service : une pose propre, pensée pour durer.</p></div>
+  </div>
+  <div class="pac-media">
+    <article class="pac-video rv">
+      <div class="eyebrow">Vidéo engagement qualité</div>
+      <h3>Saga : Installateur de pompe à chaleur</h3>
+      <video controls preload="metadata" aria-label="Saga : Installateur de pompe à chaleur">
+        <source src="https://prive.qualit-enr.org/img/upload/QualiPV%20RGE_web.mp4" type="video/mp4">
+        Votre navigateur ne peut pas lire cette vidéo.
+      </video>
+    </article>
+    <aside class="pac-schema rv">
+      <div class="eyebrow">Animation pédagogique</div>
+      <h3>Schéma d’une pompe à chaleur</h3>
+      <p>Le schéma fourni est un ancien fichier Flash, qui n’est plus pris en charge par la plupart des navigateurs. Vous pouvez accéder au fichier d’origine ci-dessous.</p>
+      <a class="btn ghost" href="https://www.qualit-enr.org/img/upload/schema-pompe-chaleur-pro.swf" target="_blank" rel="noopener noreferrer">Ouvrir le fichier Flash</a>
+    </aside>
   </div>
   <div class="use rv"><span><svg class="i" aria-hidden="true"><use href="#i-home"/></svg>Maison individuelle</span><span><svg class="i" aria-hidden="true"><use href="#i-building"/></svg>Appartement</span><span><svg class="i" aria-hidden="true"><use href="#i-bed"/></svg>Chambres & séjour</span><span><svg class="i" aria-hidden="true"><use href="#i-hat"/></svg>Extension & rénovation</span><span><svg class="i" aria-hidden="true"><use href="#i-sun"/></svg>Complément d'une installation solaire</span></div>
 <div class="subsim" id="simulateur">
